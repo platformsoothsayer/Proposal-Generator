@@ -1,0 +1,13 @@
+[
+  { "id": "CON-1001-01", "accountId": "ACC-1001", "name": "Rami Haddad", "nameAr": "رامي حداد", "title": "Head of Information Technology", "titleAr": "رئيس تقنية المعلومات", "email": "rami.haddad@tyloscrest.example", "phone": "+973 1700 4101", "role": "Decision maker" },
+  { "id": "CON-1001-02", "accountId": "ACC-1001", "name": "Leena Saeed", "nameAr": "لينا سعيد", "title": "Finance Manager", "titleAr": "مديرة المالية", "email": "leena.saeed@tyloscrest.example", "phone": "+973 1700 4102", "role": "Billing" },
+  { "id": "CON-1002-01", "accountId": "ACC-1002", "name": "Omar Nasser", "nameAr": "عمر ناصر", "title": "IT Manager", "titleAr": "مدير تقنية المعلومات", "email": "omar.nasser@qalalimedical.example", "phone": "+973 1700 5201", "role": "Decision maker" },
+  { "id": "CON-1002-02", "accountId": "ACC-1002", "name": "Huda Kamal", "nameAr": "هدى كمال", "title": "Procurement Lead", "titleAr": "رئيسة المشتريات", "email": "huda.kamal@qalalimedical.example", "phone": "+973 1700 5202", "role": "Influencer" },
+  { "id": "CON-1002-03", "accountId": "ACC-1002", "name": "Salman Ebrahim", "nameAr": "سلمان إبراهيم", "title": "Accounts Payable", "titleAr": "الحسابات الدائنة", "email": "ap@qalalimedical.example", "phone": "+973 1700 5203", "role": "Billing" },
+  { "id": "CON-1003-01", "accountId": "ACC-1003", "name": "Yousif Al Baker", "nameAr": "يوسف البكر", "title": "Director of IT", "titleAr": "مدير تقنية المعلومات", "email": "yousif.albaker@sadafcoast.example", "phone": "+973 1700 6301", "role": "Decision maker" },
+  { "id": "CON-1003-02", "accountId": "ACC-1003", "name": "Mariam Fadhel", "nameAr": "مريم فاضل", "title": "Financial Controller", "titleAr": "المراقبة المالية", "email": "mariam.fadhel@sadafcoast.example", "phone": "+973 1700 6302", "role": "Billing" },
+  { "id": "CON-1004-01", "accountId": "ACC-1004", "name": "Kareem Jaber", "nameAr": "", "title": "Operations Director", "titleAr": "", "email": "k.jaber@aldanagrove.example", "phone": "+973 1700 7401", "role": "Decision maker" },
+  { "id": "CON-1005-01", "accountId": "ACC-1005", "name": "Noor Habib", "nameAr": "", "title": "Head of Infrastructure", "titleAr": "", "email": "noor.habib@corvane.example", "phone": "+973 1700 7501", "role": "Decision maker" },
+  { "id": "CON-1006-01", "accountId": "ACC-1006", "name": "Tariq Mansoor", "nameAr": "", "title": "General Manager", "titleAr": "", "email": "tariq@pearlwater.example", "phone": "+973 1700 7601", "role": "Decision maker" },
+  { "id": "CON-1007-01", "accountId": "ACC-1007", "name": "Dana Youssef", "nameAr": "", "title": "IT Coordinator", "titleAr": "", "email": "dana.youssef@tamarindpoint.example", "phone": "+973 1700 7701", "role": "Decision maker" }
+]

@@ -1,0 +1,6 @@
+[
+  { "id": "IB-1002-01", "accountId": "ACC-1002", "locationId": "LOC-1002-01", "sku": "KT-DIA-200", "sla": "Standard", "managedRouter": false, "customerCpe": true, "startedMonthsAgo": 22, "endsInDays": 426, "status": "Active" },
+  { "id": "IB-1003-01", "accountId": "ACC-1003", "locationId": "LOC-1003-01", "sku": "KT-DIA-050", "sla": "Standard", "managedRouter": true, "customerCpe": false, "startedMonthsAgo": 23, "endsInDays": 45, "status": "Active" },
+  { "id": "IB-1004-01", "accountId": "ACC-1004", "locationId": null, "sku": "KT-DIA-100", "sla": "Standard", "managedRouter": true, "customerCpe": false, "startedMonthsAgo": 30, "endsInDays": 190, "status": "Active" },
+  { "id": "IB-1005-01", "accountId": "ACC-1005", "locationId": null, "sku": "KT-DIA-500", "sla": "Premium", "managedRouter": true, "customerCpe": false, "startedMonthsAgo": 14, "endsInDays": 300, "status": "Active" }
+]

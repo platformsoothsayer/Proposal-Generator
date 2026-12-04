@@ -1,0 +1,64 @@
+[
+  {
+    "id": "ACC-1001", "legalName": "Tylos Crest Capital B.S.C. (c)", "legalNameAr": "تايلوس كرست كابيتال ش.م.ب. (مقفلة)", "shortName": "Tylos Crest Capital",
+    "status": "New logo", "customerSinceYear": null, "segment": "Enterprise", "vertical": "Banking and Financial Services", "sizeBand": "50 to 249 employees",
+    "cr": "158204-1", "vat": "220158204100003",
+    "address": { "office": "Office 2104", "building": "1398", "road": "4626", "block": "346", "area": "Bahrain Financial Harbour", "city": "Manama" },
+    "billingEntity": "Tylos Crest Capital B.S.C. (c)", "preferredLanguage": "en", "pbxSipEnabled": null, "existingKalaamNumbers": 0, "numbersAtOtherOperator": 0,
+    "complete": true,
+    "locations": [
+      { "id": "LOC-1001-01", "name": "Head Office", "nameAr": "المكتب الرئيسي", "office": "Office 2104", "building": "1398", "road": "4626", "block": "346", "area": "Bahrain Financial Harbour" }
+    ]
+  },
+  {
+    "id": "ACC-1002", "legalName": "Qalali Medical Centers W.L.L.", "legalNameAr": "مراكز قلالي الطبية ذ.م.م", "shortName": "Qalali Medical Centers",
+    "status": "Existing customer", "customerSinceYear": 2021, "segment": "Enterprise", "vertical": "Healthcare", "sizeBand": "250 to 999 employees",
+    "cr": "113577-1", "vat": "220113577200001",
+    "address": { "office": "", "building": "2215", "road": "2830", "block": "428", "area": "Seef", "city": "Manama" },
+    "billingEntity": "Qalali Medical Centers W.L.L., Finance Department", "preferredLanguage": "en", "pbxSipEnabled": false, "existingKalaamNumbers": 0, "numbersAtOtherOperator": 0,
+    "complete": true,
+    "locations": [
+      { "id": "LOC-1002-01", "name": "HQ Seef", "nameAr": "المقر الرئيسي، السيف", "office": "", "building": "2215", "road": "2830", "block": "428", "area": "Seef" },
+      { "id": "LOC-1002-02", "name": "Muharraq Clinic", "nameAr": "عيادة المحرق", "office": "", "building": "1045", "road": "2412", "block": "208", "area": "Muharraq" },
+      { "id": "LOC-1002-03", "name": "Riffa Clinic", "nameAr": "عيادة الرفاع", "office": "", "building": "330", "road": "105", "block": "901", "area": "Riffa" },
+      { "id": "LOC-1002-04", "name": "Isa Town Clinic", "nameAr": "عيادة مدينة عيسى", "office": "", "building": "612", "road": "621", "block": "806", "area": "Isa Town" },
+      { "id": "LOC-1002-05", "name": "Hamad Town Clinic", "nameAr": "عيادة مدينة حمد", "office": "", "building": "1411", "road": "309", "block": "1203", "area": "Hamad Town" },
+      { "id": "LOC-1002-06", "name": "Budaiya Clinic", "nameAr": "عيادة البديع", "office": "", "building": "905", "road": "4925", "block": "549", "area": "Budaiya" }
+    ]
+  },
+  {
+    "id": "ACC-1003", "legalName": "Sadaf Coast Hotels and Residences W.L.L.", "legalNameAr": "فنادق ومساكن ساحل الصدف ذ.م.م", "shortName": "Sadaf Coast Hotels",
+    "status": "Existing customer", "customerSinceYear": 2023, "segment": "Enterprise", "vertical": "Hospitality", "sizeBand": "250 to 999 employees",
+    "cr": "141920-2", "vat": "220141920300009",
+    "address": { "office": "", "building": "1150", "road": "3803", "block": "340", "area": "Juffair", "city": "Manama" },
+    "billingEntity": "Sadaf Coast Hotels and Residences W.L.L.", "preferredLanguage": "ar", "pbxSipEnabled": true, "existingKalaamNumbers": 0, "numbersAtOtherOperator": 40,
+    "complete": true,
+    "locations": [
+      { "id": "LOC-1003-01", "name": "Sadaf Coast Juffair", "nameAr": "ساحل الصدف، الجفير", "office": "", "building": "1150", "road": "3803", "block": "340", "area": "Juffair" }
+    ]
+  },
+  {
+    "id": "ACC-1004", "legalName": "Aldana Grove Engineering W.L.L.", "legalNameAr": "", "shortName": "Aldana Grove Engineering",
+    "status": "Existing customer", "customerSinceYear": 2019, "segment": "Enterprise", "vertical": "Construction and Engineering", "sizeBand": "250 to 999 employees",
+    "cr": "098431-1", "vat": "", "address": { "office": "", "building": "411", "road": "1702", "block": "617", "area": "Sitra", "city": "Sitra" },
+    "billingEntity": "", "preferredLanguage": "en", "pbxSipEnabled": null, "existingKalaamNumbers": 0, "numbersAtOtherOperator": 0, "complete": false, "locations": []
+  },
+  {
+    "id": "ACC-1005", "legalName": "Corvane Retail Holdings B.S.C. (c)", "legalNameAr": "", "shortName": "Corvane Retail",
+    "status": "Existing customer", "customerSinceYear": 2020, "segment": "Enterprise", "vertical": "Retail", "sizeBand": "1,000 employees or more",
+    "cr": "104772-3", "vat": "", "address": { "office": "", "building": "77", "road": "1901", "block": "319", "area": "Hoora", "city": "Manama" },
+    "billingEntity": "", "preferredLanguage": "en", "pbxSipEnabled": null, "existingKalaamNumbers": 0, "numbersAtOtherOperator": 0, "complete": false, "locations": []
+  },
+  {
+    "id": "ACC-1006", "legalName": "Pearlwater Logistics W.L.L.", "legalNameAr": "", "shortName": "Pearlwater Logistics",
+    "status": "Existing customer", "customerSinceYear": 2022, "segment": "SME", "vertical": "Transport and Logistics", "sizeBand": "50 to 249 employees",
+    "cr": "131208-1", "vat": "", "address": { "office": "", "building": "2504", "road": "2481", "block": "224", "area": "Muharraq", "city": "Muharraq" },
+    "billingEntity": "", "preferredLanguage": "en", "pbxSipEnabled": null, "existingKalaamNumbers": 0, "numbersAtOtherOperator": 0, "complete": false, "locations": []
+  },
+  {
+    "id": "ACC-1007", "legalName": "Tamarind Point Education W.L.L.", "legalNameAr": "", "shortName": "Tamarind Point Education",
+    "status": "New logo", "customerSinceYear": null, "segment": "Enterprise", "vertical": "Education", "sizeBand": "250 to 999 employees",
+    "cr": "149955-1", "vat": "", "address": { "office": "", "building": "1608", "road": "3922", "block": "939", "area": "Riffa", "city": "Riffa" },
+    "billingEntity": "", "preferredLanguage": "en", "pbxSipEnabled": null, "existingKalaamNumbers": 0, "numbersAtOtherOperator": 0, "complete": false, "locations": []
+  }
+]

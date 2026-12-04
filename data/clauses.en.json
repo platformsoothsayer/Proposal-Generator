@@ -1,0 +1,17 @@
+{
+  "library": "KT-CL 2.4",
+  "owner": "Legal",
+  "approvedOn": "2026-09-30",
+  "slaAnnex": "KT-CL 2.4 Annex A",
+  "clauses": [
+    { "id": "CL-01", "title": "Validity", "text": "This proposal is valid for 30 calendar days from the issue date shown on the cover. After that date, prices and terms are subject to confirmation by Kalaam." },
+    { "id": "CL-02", "title": "Pricing and VAT", "text": "All prices are stated in Bahraini Dinars and exclude value added tax. VAT is charged at the prevailing rate, currently 10%, and is shown separately in this proposal and on each invoice. Usage charges for voice services are billed in addition to the monthly charges." },
+    { "id": "CL-03", "title": "Billing and payment", "text": "Monthly recurring charges are billed monthly in advance from the service activation date of each service. One-time charges are billed on activation. Payment is due within 30 days of the invoice date." },
+    { "id": "CL-04", "title": "Minimum term and early termination", "text": "Each service is provided for the contract term stated in this proposal, and all services end on the same date. If the customer ends a service before the end of the term, early termination charges apply as set out in the Master Services Agreement." },
+    { "id": "CL-05", "title": "Site survey", "text": "Delivery dates are subject to a site survey. Where the survey identifies civil works, building permissions or third-party access that were not known at the time of this proposal, Kalaam will inform the customer of the impact on the delivery date before work starts." },
+    { "id": "CL-06", "title": "Customer responsibilities", "text": "The customer provides access to its premises, a suitable equipment location with power and environmental conditions, and the information Kalaam reasonably needs to deliver the services. Delays caused by the customer extend the delivery date by the same period." },
+    { "id": "CL-07", "title": "Data protection", "text": "Kalaam processes personal data received in connection with the services in accordance with the Personal Data Protection Law of the Kingdom of Bahrain, Law No. 30 of 2018, and only for the purpose of providing, billing and supporting the services." },
+    { "id": "CL-08", "title": "Governing law", "text": "This proposal and any agreement formed on its acceptance are governed by the laws of the Kingdom of Bahrain, and the courts of the Kingdom of Bahrain have jurisdiction over any dispute." },
+    { "id": "CL-09", "title": "Master Services Agreement", "text": "On acceptance, the services are provided under the Kalaam Master Services Agreement and the service schedules for the services ordered. If there is a conflict, the Master Services Agreement takes precedence over this proposal, except for the prices stated here." }
+  ]
+}

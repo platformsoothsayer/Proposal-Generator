@@ -1,0 +1,18 @@
+{
+  "version": "AM-2026.3",
+  "owner": "Sales Operations",
+  "effectiveFrom": "2026-10-01",
+  "discountBands": [
+    { "id": "band-1", "maxBp": 500, "roles": [], "label": "No approval" },
+    { "id": "band-2", "maxBp": 1200, "roles": ["head-enterprise-sales"], "label": "Head of Enterprise Sales" },
+    { "id": "band-3", "maxBp": 2000, "roles": ["cco", "commercial-finance"], "label": "CCO and Finance" }
+  ],
+  "nonStandardAboveBp": 2000,
+  "tcvThresholdFils": 150000000,
+  "minMarginBp": 3500,
+  "waiver24Role": "head-enterprise-sales",
+  "offnetRole": "service-delivery",
+  "premiumOffnetRole": "service-delivery",
+  "order": ["service-delivery", "head-enterprise-sales", "cco", "commercial-finance"],
+  "targetTurnaroundHours": 4
+}

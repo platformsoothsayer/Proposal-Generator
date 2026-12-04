@@ -1,0 +1,30 @@
+{
+  "version": "COV-2026.11",
+  "owner": "Service Delivery",
+  "updatedOn": "2026-11-20",
+  "areas": [
+    { "en": "Manama", "ar": "المنامة", "blocks": [302, 304, 305, 306, 308, 316, 317, 318] },
+    { "en": "Bahrain Financial Harbour", "ar": "مرفأ البحرين المالي", "blocks": [346] },
+    { "en": "Seef", "ar": "السيف", "blocks": [428, 436] },
+    { "en": "Juffair", "ar": "الجفير", "blocks": [340, 341, 342] },
+    { "en": "Hoora", "ar": "الحورة", "blocks": [320, 321] },
+    { "en": "Adliya", "ar": "العدلية", "blocks": [338] },
+    { "en": "Sanabis", "ar": "السنابس", "blocks": [410] },
+    { "en": "Zinj", "ar": "الزنج", "blocks": [362] },
+    { "en": "Tubli", "ar": "توبلي", "blocks": [701, 703] },
+    { "en": "Sitra", "ar": "سترة", "blocks": [601, 609, 615] },
+    { "en": "Muharraq", "ar": "المحرق", "blocks": [204, 208, 210, 216] },
+    { "en": "Arad", "ar": "عراد", "blocks": [244] },
+    { "en": "Amwaj Islands", "ar": "جزر أمواج", "blocks": [257] },
+    { "en": "Hidd", "ar": "الحد", "blocks": [111, 112] },
+    { "en": "Riffa", "ar": "الرفاع", "blocks": [901, 903, 905, 923] },
+    { "en": "Isa Town", "ar": "مدينة عيسى", "blocks": [801, 806, 808, 810] },
+    { "en": "Hamad Town", "ar": "مدينة حمد", "blocks": [1203, 1205, 1208] },
+    { "en": "Budaiya", "ar": "البديع", "blocks": [549, 550] },
+    { "en": "Saar", "ar": "سار", "blocks": [527, 529] },
+    { "en": "Janabiya", "ar": "الجنبية", "blocks": [572] },
+    { "en": "Askar", "ar": "عسكر", "blocks": [960] }
+  ],
+  "onNetBlocks": [111, 112, 204, 208, 210, 216, 244, 257, 302, 304, 305, 306, 308, 316, 317, 318, 320, 321, 338, 340, 341, 342, 346, 362, 410, 428, 436, 601, 609, 615, 701, 703, 801, 806, 808, 810, 901, 903, 905, 923, 1203, 1205, 1208, 529],
+  "offNetNote": "Blocks not listed as on-net are served off-net through a partner last mile, subject to Service Delivery feasibility."
+}

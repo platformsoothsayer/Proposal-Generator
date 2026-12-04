@@ -1,0 +1,16 @@
+{
+  "current": "KT-TPL-STD 3.2",
+  "owner": "Marketing and Brand",
+  "versions": [
+    { "version": "KT-TPL-STD 3.2", "status": "Current", "locked": true, "approvedOn": "2026-09-15", "approvedBy": "Marketing and Brand", "brandTokens": "BT-1.0", "notes": "Arabic layout mirrored. Implementation timeline added. Footer carries template, clause library and fingerprint." },
+    { "version": "KT-TPL-STD 3.1", "status": "Retired", "locked": true, "approvedOn": "2026-05-02", "approvedBy": "Marketing and Brand", "brandTokens": "BT-1.0", "notes": "Service level section split from commercial summary." },
+    { "version": "KT-TPL-STD 3.0", "status": "Retired", "locked": true, "approvedOn": "2026-01-20", "approvedBy": "Marketing and Brand", "brandTokens": "BT-0.9", "notes": "First standardized master template." }
+  ],
+  "sections": ["cover", "letter", "summary", "requirements", "solution", "sites", "sla", "commercial", "plan", "terms", "acceptance"],
+  "mandatorySections": ["cover", "letter", "summary", "requirements", "solution", "sites", "sla", "commercial", "plan", "terms", "acceptance"],
+  "footer": { "present": true, "fields": ["ref", "version", "pages", "template", "clauseLibrary", "confidential", "demonstration"] },
+  "variants": {
+    "letter": { "new": ["letter.new.standard", "letter.new.concise"], "expansion": ["letter.expansion.standard", "letter.expansion.concise"], "renewal": ["letter.renewal.standard", "letter.renewal.concise"] },
+    "summary": { "new": ["summary.new.standard", "summary.new.outcomes"], "expansion": ["summary.expansion.standard", "summary.expansion.outcomes"], "renewal": ["summary.renewal.standard", "summary.renewal.outcomes"] }
+  }
+}

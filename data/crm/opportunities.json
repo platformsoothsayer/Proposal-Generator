@@ -1,0 +1,9 @@
+[
+  { "id": "OPP-2026-0412", "accountId": "ACC-1001", "name": "Head office internet with resilience", "stage": "Proposal", "type": "new", "expectedCloseInDays": 30, "proposalStageSinceDays": 1, "owner": "Account Manager", "scenario": "A" },
+  { "id": "OPP-2026-0398", "accountId": "ACC-1002", "name": "Branch network modernization (SD-WAN)", "stage": "Proposal", "type": "expansion", "expectedCloseInDays": 45, "proposalStageSinceDays": 2, "owner": "Account Manager", "scenario": "B" },
+  { "id": "OPP-2026-0420", "accountId": "ACC-1003", "name": "Renewal, bandwidth upgrade and SIP voice", "stage": "Proposal", "type": "renewal", "expectedCloseInDays": 40, "proposalStageSinceDays": 1, "owner": "Account Manager", "scenario": "C" },
+  { "id": "OPP-2026-0371", "accountId": "ACC-1004", "name": "Site office connectivity, Sitra yard", "stage": "Qualification", "type": "expansion", "expectedCloseInDays": 75, "proposalStageSinceDays": null, "owner": "Account Manager", "scenario": null },
+  { "id": "OPP-2026-0355", "accountId": "ACC-1005", "name": "Store network refresh", "stage": "Negotiation", "type": "expansion", "expectedCloseInDays": 20, "proposalStageSinceDays": null, "owner": "Account Manager", "scenario": null },
+  { "id": "OPP-2026-0388", "accountId": "ACC-1006", "name": "Warehouse internet upgrade", "stage": "Qualification", "type": "renewal", "expectedCloseInDays": 60, "proposalStageSinceDays": null, "owner": "Account Manager", "scenario": null },
+  { "id": "OPP-2026-0402", "accountId": "ACC-1007", "name": "Campus connectivity", "stage": "Discovery", "type": "new", "expectedCloseInDays": 90, "proposalStageSinceDays": null, "owner": "Account Manager", "scenario": null }
+]
