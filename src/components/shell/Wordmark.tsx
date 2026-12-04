@@ -9,7 +9,7 @@ export function Wordmark({ size = 20, inverted = false }: { size?: number; inver
     return <img src={logo} alt="Kalaam" style={{ height: size }} />;
   }
   return (
-    <span style={{ fontSize: size, color: inverted ? "#fff" : "var(--kt-primary)", fontWeight: 700, letterSpacing: "-0.02em", lineHeight: 1 }} aria-label="Kalaam">
+    <span style={{ fontSize: size, color: inverted ? "#fff" : "var(--kt-primary)", fontWeight: 700, letterSpacing: "-0.02em", lineHeight: 1 }} >
       kalaam
     </span>
   );

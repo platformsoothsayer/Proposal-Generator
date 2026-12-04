@@ -11,8 +11,8 @@
       "checklist": ["Discount bands confirmed: 5%, 12% and 20%", "Installation waiver rule at 24 months confirmed", "Approvals inbox and change request flow tested", "Carry-forward of unchanged approvals accepted", "4 business hour turnaround target agreed"]
     },
     {
-      "id": "sales-operations", "name": "Sales Operations and Bid Desk", "who": "Catalogue, price book, rules and templates owners", "signoffRole": "sales-operations",
-      "owns": "Owns the catalogue, price book, rules and templates in the tool. Accepts the admin screens and change logging.",
+      "id": "sales-operations", "name": "Sales Operations and Bid Desk", "who": "Catalog, price book, rules and templates owners", "signoffRole": "sales-operations",
+      "owns": "Owns the catalog, price book, rules and templates in the tool. Accepts the admin screens and change logging.",
       "checklist": ["Price book PB-2026.4 loaded and verified line by line", "Approval matrix thresholds editable with change log", "Rules R01 to R20 reviewed with owners", "Non-standard route to Bid Desk confirmed", "Reference numbering KT-PRO confirmed"]
     },
     {

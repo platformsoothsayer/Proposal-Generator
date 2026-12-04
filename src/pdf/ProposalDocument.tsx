@@ -458,10 +458,35 @@ function lineDescription(m: DocModel, l: SnapshotLine): ReactNode {
   );
 }
 
+/** Identical lines at several sites are shown once, with the sites listed and the quantity summed. */
+interface LineGroup {
+  key: string;
+  first: SnapshotLine;
+  siteIds: (string | null)[];
+  qty: number;
+  amountFils: number;
+  originalAmountFils: number;
+}
+function groupLines(lines: SnapshotLine[]): LineGroup[] {
+  const groups: LineGroup[] = [];
+  for (const l of lines) {
+    const key = [l.sku, l.unitFils, l.type, l.waived, l.waiverReason, l.category].join("|");
+    const g = groups.find((x) => x.key === key);
+    if (g) {
+      g.siteIds.push(l.siteId);
+      g.qty += l.qty;
+      g.amountFils += l.amountFils;
+      g.originalAmountFils += l.originalAmountFils;
+    } else groups.push({ key, first: l, siteIds: [l.siteId], qty: l.qty, amountFils: l.amountFils, originalAmountFils: l.originalAmountFils });
+  }
+  return groups;
+}
+
 function Commercial({ m }: { m: DocModel }) {
   const { t, s } = m;
-  const rec = s.lines.filter((l) => l.recurring);
-  const nrc = s.lines.filter((l) => !l.recurring);
+  const rec = groupLines(s.lines.filter((l) => l.recurring));
+  const nrc = groupLines(s.lines.filter((l) => !l.recurring));
+  const sites = (g: LineGroup) => (g.siteIds.length > 1 ? `${g.siteIds.length} ${t("common.sites")}: ${m.join(g.siteIds.map((id) => m.siteName(id)))}` : m.siteName(g.siteIds[0]));
   const sipSite = s.sites.find((x) => x.sip);
   return (
     <section className="section" data-section="commercial">
@@ -479,21 +504,21 @@ function Commercial({ m }: { m: DocModel }) {
           </tr>
         </thead>
         <tbody>
-          {rec.map((l) => (
-            <tr key={l.key} className={l.amountFils < 0 ? "neg" : undefined}>
+          {rec.map((g) => (
+            <tr key={g.key} className={g.amountFils < 0 ? "neg" : undefined}>
               <td>
-                <B className="mono">{l.sku}</B>
+                <B className="mono">{g.first.sku}</B>
               </td>
-              <td>{lineDescription(m, l)}</td>
-              <td className="small">{m.siteName(l.siteId)}</td>
+              <td>{lineDescription(m, g.first)}</td>
+              <td className="small">{sites(g)}</td>
               <td className="r num">
-                <B>{l.qty}</B>
-              </td>
-              <td className="r num">
-                <B>{m.money(l.unitFils)}</B>
+                <B>{g.qty}</B>
               </td>
               <td className="r num">
-                <B>{m.money(l.amountFils)}</B>
+                <B>{m.money(g.first.unitFils)}</B>
+              </td>
+              <td className="r num">
+                <B>{m.money(g.amountFils)}</B>
               </td>
             </tr>
           ))}
@@ -546,29 +571,29 @@ function Commercial({ m }: { m: DocModel }) {
           </tr>
         </thead>
         <tbody>
-          {nrc.map((l) => (
-            <tr key={l.key}>
+          {nrc.map((g) => (
+            <tr key={g.key}>
               <td>
-                <B className="mono">{l.sku}</B>
+                <B className="mono">{g.first.sku}</B>
               </td>
               <td>
-                {m.itemName(l.sku)}
-                {l.waived ? <span className="tag">{l.waiverReason === "approved24" ? t("commercial.waivedApproved") : t("commercial.waivedAuto")}</span> : null}
+                {m.itemName(g.first.sku)}
+                {g.first.waived ? <span className="tag">{g.first.waiverReason === "approved24" ? t("commercial.waivedApproved") : t("commercial.waivedAuto")}</span> : null}
               </td>
-              <td className="small">{m.siteName(l.siteId)}</td>
+              <td className="small">{sites(g)}</td>
               <td className="r num">
-                <B>{l.qty}</B>
-              </td>
-              <td className="r num">
-                <B>{m.money(l.unitFils)}</B>
+                <B>{g.qty}</B>
               </td>
               <td className="r num">
-                {l.waived ? (
+                <B>{m.money(g.first.unitFils)}</B>
+              </td>
+              <td className="r num">
+                {g.first.waived ? (
                   <>
-                    <B className="strike">{m.money(l.originalAmountFils)}</B> <B>{m.money(0)}</B>
+                    <B className="strike">{m.money(g.originalAmountFils)}</B> <B>{m.money(0)}</B>
                   </>
                 ) : (
-                  <B>{m.money(l.amountFils)}</B>
+                  <B>{m.money(g.amountFils)}</B>
                 )}
               </td>
             </tr>
@@ -687,12 +712,12 @@ function Terms({ m }: { m: DocModel }) {
       <p className="muted">{t("terms.intro")}</p>
       {m.clauses.map((c) => (
         <div className="clause" key={c.id}>
-          <h4>
+          <h3 className="clause-title">
             <span className="cid">
               <B>{c.id}</B>
             </span>
             {c.title}
-          </h4>
+          </h3>
           <div>{c.text}</div>
         </div>
       ))}
@@ -704,7 +729,7 @@ function Acceptance({ m, fingerprint }: { m: DocModel; fingerprint: string }) {
   const { t, s } = m;
   const block = (title: string, name = "", role = "") => (
     <div className="sigblock">
-      <h4>{title}</h4>
+      <h3 className="sig-title">{title}</h3>
       <div className="sigline">
         <span>{t("acceptance.name")}</span>
         <span>{name}</span>
@@ -770,10 +795,10 @@ export function ProposalDocument({ snapshot, lang, fingerprint, mode }: Proposal
   ];
   return (
     <div className={`ktdoc ${mode}`} dir={m.ar ? "rtl" : "ltr"} lang={lang} data-template={TEMPLATES.current} data-fingerprint={fingerprint}>
-      {mode === "print" ? <div className="watermark">{t("footer.watermark")}</div> : null}
+      {mode === "print" ? <div className="watermark" aria-hidden="true">{t("footer.watermark")}</div> : null}
       {pages.map((content, i) => (
         <div className="page" key={i}>
-          {mode === "screen" ? <div className="watermark">{t("footer.watermark")}</div> : null}
+          {mode === "screen" ? <div className="watermark" aria-hidden="true">{t("footer.watermark")}</div> : null}
           {content}
           {mode === "screen" ? (
             <div className="doc-footer">

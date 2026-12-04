@@ -19,7 +19,8 @@
     "hub": "Hub",
     "branch": "Branch",
     "existing": "Existing",
-    "toBeSupplied": "[to be supplied]"
+    "toBeSupplied": "[to be supplied]",
+    "sites": "sites"
   },
   "company": {
     "name": "Kalaam Telecom Bahrain B.S.C. (c)",

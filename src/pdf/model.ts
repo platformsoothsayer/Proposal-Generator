@@ -4,6 +4,17 @@ import { formatAmount, formatBp } from "@/lib/engine/money";
 import type { Family, Lang, Snapshot } from "@/lib/engine/types";
 import { makeT } from "@/i18n";
 
+/**
+ * In Arabic text, isolates left-to-right runs (numbers with units, phone numbers, percentages)
+ * with Unicode isolates so they keep their order, for example "50 Mbps" and "+973 1610 0100".
+ */
+export function isolateLtr(s: string): string {
+  return s.replace(/[+]?\d[\d\s.,]*(?:\s?(?:Mbps|Gbps|%))?|\d+%/g, (m) => {
+    const trimmed = m.replace(/\s+$/, "");
+    return `\u2066${trimmed}\u2069${m.slice(trimmed.length)}`;
+  });
+}
+
 export type SnapshotSite = Snapshot["sites"][number];
 export type SnapshotLine = Snapshot["lines"][number];
 
@@ -17,11 +28,11 @@ export function docModel(s: Snapshot, lang: Lang) {
   const bhd = (fils: number) => (ar ? `${formatAmount(fils)} ${t("common.currency")}` : `${t("common.currency")} ${formatAmount(fils)}`);
   const itemName = (sku: string) => {
     const it = CATALOG.items[sku];
-    return it ? (ar ? it.nameAr || it.name : it.name) : sku;
+    return it ? (ar ? isolateLtr(it.nameAr || it.name) : it.name) : sku;
   };
   const itemShort = (sku: string) => {
     const it = CATALOG.items[sku];
-    return it ? (ar ? it.shortAr || it.short : it.short) : sku;
+    return it ? (ar ? isolateLtr(it.shortAr || it.short) : it.short) : sku;
   };
   const familyName = (f: Family) => (ar ? CATALOG.families[f].nameAr : CATALOG.families[f].name);
   const familyDesc = (f: Family) => (ar ? CATALOG.families[f].descriptionAr : CATALOG.families[f].description);
@@ -51,7 +62,8 @@ export function docModel(s: Snapshot, lang: Lang) {
     return mbps >= 1000 ? `${mbps / 1000} Gbps` : `${mbps} Mbps`;
   };
   const clauses = CLAUSES[lang].clauses;
-  return { t, ar, lang, s, families, join, money, bhd, itemName, itemShort, itemDesc, familyName, familyDesc, siteName, address, area, customerName, customerShort, contactName, contactTitle, date, serviceTitles, slaTier, bandwidthLabel, clauses, pct: formatBp };
+  const tt = (key: string, params?: Record<string, string | number>) => (ar ? isolateLtr(t(key, params)) : t(key, params));
+  return { t: tt, ar, lang, s, families, join, money, bhd, itemName, itemShort, itemDesc, familyName, familyDesc, siteName, address, area, customerName, customerShort, contactName, contactTitle, date, serviceTitles, slaTier, bandwidthLabel, clauses, pct: formatBp };
 }
 export type DocModel = ReturnType<typeof docModel>;
 

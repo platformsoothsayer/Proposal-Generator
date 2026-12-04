@@ -21,7 +21,7 @@ export const DEFINITIONS = {
       "The clock starts on Start proposal (or Use these details in assisted intake).",
       "The clock stops when the first PDF of that version is ready to download.",
       "The clock pauses while the proposal waits for an approver. Approval wait is measured separately as approval turnaround.",
-      "The target applies to standard proposals: catalogue products, customer in the CRM, no non-standard terms.",
+      "The target applies to standard proposals: catalog products, customer in the CRM, no non-standard terms.",
       "Active seconds, paused seconds and the result are stored per version.",
     ],
   },
@@ -66,8 +66,8 @@ export const DEFINITIONS = {
   standard: {
     title: "What standard product means",
     points: [
-      "Every line is in the catalogue, priced from the active price book, uses the standard clause library and stays inside the discount matrix.",
-      "Anything else (discount above 20%, products not in the catalogue, clause deviations) is routed to the Bid Desk and shown as: Non-standard deal. Route to Bid Desk.",
+      "Every line is in the catalog, priced from the active price book, uses the standard clause library and stays inside the discount matrix.",
+      "Anything else (discount above 20%, products not in the catalog, clause deviations) is routed to the Bid Desk and shown as: Non-standard deal. Route to Bid Desk.",
     ],
   },
 } as const;

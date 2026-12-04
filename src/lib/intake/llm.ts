@@ -5,7 +5,7 @@ import { detectLanguage, extractWithRules } from "./parser";
 import { llmExtractionSchema, type Extraction, type LlmExtraction } from "./schema";
 
 const SYSTEM = `You extract proposal configuration values from a customer email sent to Kalaam Telecom Bahrain.
-Services in the catalogue: DIA (Managed Dedicated Internet Access), SDW (Managed SD-WAN), SIP (SIP Trunk).
+Services in the catalog: DIA (Managed Dedicated Internet Access), SDW (Managed SD-WAN), SIP (SIP Trunk).
 Only report values the email states or clearly implies. Never invent prices or customers.
 For each extracted value, add a field with key, label, value, a confidence between 0 and 1, and the exact source phrase copied from the email.
 termMonths is 12, 24 or 36. discountPct is the requested discount in percent. outputLanguage is "ar" when the customer asks for Arabic.`;

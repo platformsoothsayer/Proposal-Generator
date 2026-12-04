@@ -40,7 +40,7 @@ function Products() {
         <div>
           <CardTitle>Products and approved descriptions</CardTitle>
           <CardDescription>
-            Catalogue {CATALOG.version}, owner {CATALOG.owner}, approved {CATALOG.approvedOn}. Only three standard services.
+            Catalog {CATALOG.version}, owner {CATALOG.owner}, approved {CATALOG.approvedOn}. Only three standard services.
           </CardDescription>
         </div>
         <Badge tone="warn">Arabic text: {(CATALOG as unknown as { arabicReviewStatus: string }).arabicReviewStatus}</Badge>
@@ -423,7 +423,7 @@ export default function AdminPage() {
   const tab = params.tab?.[0] ?? "products";
   return (
     <div className="space-y-4">
-      <PageHeader title="Admin" kicker="Sales Operations" description="Governed reference data: catalogue, price book, approval matrix, rules, clause library and templates. Every change is versioned and logged." />
+      <PageHeader title="Admin" kicker="Sales Operations" description="Governed reference data: catalog, price book, approval matrix, rules, clause library and templates. Every change is versioned and logged." />
       {role !== "sales-operations" ? (
         <div className="flex flex-wrap items-center gap-3 rounded-[6px] border border-warn/30 bg-warn-soft px-3 py-2 text-[14px] text-warn">
           <ShieldAlert className="size-4" />

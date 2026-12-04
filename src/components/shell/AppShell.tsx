@@ -17,7 +17,7 @@ import { Wordmark } from "./Wordmark";
 
 function Avatar({ role, small }: { role: Role; small?: boolean }) {
   return (
-    <span aria-hidden className={cn("inline-flex items-center justify-center rounded-full bg-primary font-semibold text-white", small ? "size-6 text-[11px]" : "size-7 text-[12px]")}>
+    <span aria-hidden className={cn("inline-flex items-center justify-center rounded-full bg-primary font-semibold text-white", small ? "size-6 text-[12px]" : "size-7 text-[12px]")}>
       {ROLE_INITIALS[role]}
     </span>
   );
@@ -29,7 +29,7 @@ function RoleSwitcher() {
   return (
     <Menu>
       <MenuTrigger asChild>
-        <button className="flex h-9 items-center gap-2 rounded-[4px] border border-white/25 px-2 text-[14px] text-white hover:bg-white/10" data-testid="role-switcher" aria-label={`Role: ${ROLE_LABEL[role]}. Switch role`}>
+        <button className="flex h-9 items-center gap-2 rounded-[4px] border border-white/25 px-2 text-[14px] text-white hover:bg-white/10" data-testid="role-switcher" aria-label={`${ROLE_LABEL[role]}, switch role`}>
           <Avatar role={role} small />
           <span className="hidden md:inline">{ROLE_LABEL[role]}</span>
           <ChevronDown className="size-4 opacity-80" />
@@ -111,7 +111,7 @@ function TopBar() {
   const [resetOpen, setResetOpen] = useState(false);
   return (
     <header className="no-print sticky top-0 z-40 flex h-14 items-center gap-3 bg-primary px-4 text-white">
-      <Link href="/" className="flex items-center gap-2.5" aria-label="Kalaam Proposal Studio home">
+      <Link href="/" className="flex items-center gap-2.5">
         <span className="rounded-[4px] bg-white px-2 py-1">
           <Wordmark size={17} />
         </span>

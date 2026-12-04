@@ -25,7 +25,7 @@ const GUIDES: { role: string; steps: string[]; illustration: React.ReactNode }[]
     illustration: (
       <div className="flex items-center gap-2 rounded-[4px] border border-line bg-surface-2 px-2.5 py-1.5 text-[13px]">
         <Lock className="size-3.5 text-ink-3" /> Tylos Crest Capital B.S.C. (c)
-        <span className="ml-auto inline-flex items-center gap-0.5 rounded-[3px] border border-accent/30 bg-accent-soft px-1 text-[11px] font-semibold text-accent">
+        <span className="ml-auto inline-flex items-center gap-0.5 rounded-[3px] border border-accent/30 bg-accent-soft px-1 text-[12px] font-semibold text-accent">
           <Database className="size-3" /> CRM
         </span>
       </div>
@@ -103,7 +103,7 @@ const FAQ: [string, string][] = [
 const TRAINING: { name: string; minutes: number; audience: string; objectives: string[]; materials: string }[] = [
   { name: "Account managers", minutes: 60, audience: "Enterprise Sales", objectives: ["Create a standard proposal in under 2 minutes", "Use assisted intake with English and Arabic emails", "Read preflight results and fix blocks", "Submit, revise and send versions"], materials: "Quick reference card, three practice opportunities, guided tour" },
   { name: "Approvers", minutes: 30, audience: "Sales Leadership, Commercial Finance, Service Delivery", objectives: ["Work the approvals inbox", "Read reasons, margin and version differences", "Request changes with clear comments", "Understand carry-forward"], materials: "Approver guide, approval matrix summary" },
-  { name: "Sales Operations admin", minutes: 90, audience: "Sales Operations and Bid Desk", objectives: ["Maintain the price book and catalogue", "Change approval thresholds with logging", "Review rules with owners", "Coordinate UAT and sign-off"], materials: "Admin guide, change request template, rule register" },
+  { name: "Sales Operations admin", minutes: 90, audience: "Sales Operations and Bid Desk", objectives: ["Maintain the price book and catalog", "Change approval thresholds with logging", "Review rules with owners", "Coordinate UAT and sign-off"], materials: "Admin guide, change request template, rule register" },
   { name: "Train the trainer", minutes: 60, audience: "Champions from each department", objectives: ["Run the account manager session", "Answer the frequent questions", "Collect feedback for the next release"], materials: "Trainer notes, FAQ, demo script" },
 ];
 

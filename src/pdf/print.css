@@ -266,7 +266,7 @@
   break-inside: avoid;
   margin-bottom: 3.5mm;
 }
-.ktdoc .clause h4 {
+.ktdoc .clause h3.clause-title {
   margin: 0 0 1mm;
   font-size: 11pt;
   color: var(--doc-ink);
@@ -290,7 +290,7 @@
   padding: 4mm;
   break-inside: avoid;
 }
-.ktdoc .sigblock h4 {
+.ktdoc .sigblock h3.sig-title {
   margin: 0 0 4mm;
   font-size: 11pt;
   color: var(--doc-primary);

@@ -39,7 +39,7 @@ function Stepper() {
                   {n < step ? <Check className="size-3.5" /> : n}
                 </span>
                 <span className="flex-1">{label}</span>
-                {blocks > 0 && n < 6 ? <span className="rounded-full bg-bad-soft px-1.5 text-[11px] font-semibold text-bad">{blocks}</span> : null}
+                {blocks > 0 && n < 6 ? <span className="rounded-full bg-bad-soft px-1.5 text-[12px] font-semibold text-bad">{blocks}</span> : null}
               </button>
             </li>
           );
@@ -137,12 +137,9 @@ export function WizardShell({ children }: { children: React.ReactNode }) {
         <div className="min-w-0" id="tour-step-content">
           {children}
         </div>
-        <div className="hidden xl:block">
+        <div className="lg:col-span-2 xl:col-span-1">
           <LiveQuote />
         </div>
-      </div>
-      <div className="mt-5 xl:hidden">
-        <LiveQuote />
       </div>
     </div>
   );

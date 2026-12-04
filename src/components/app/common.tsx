@@ -45,7 +45,7 @@ export function CrmField({ label, value, source, syncedAt, testId, dir }: { labe
       <div className="flex items-center gap-1.5 text-[13px] font-medium text-ink-2">
         {label}
         <Tip content={<span>Source: {source}<br />Last sync: {shortDateTime(syncedAt)}<br />Read-only. The CRM is the system of record.</span>}>
-          <span className="inline-flex cursor-help items-center gap-0.5 rounded-[3px] border border-accent/30 bg-accent-soft px-1 text-[11px] font-semibold text-accent" tabIndex={0} aria-label={`CRM field, source ${source}`}>
+          <span className="inline-flex cursor-help items-center gap-0.5 rounded-[3px] border border-accent/30 bg-accent-soft px-1 text-[12px] font-semibold text-accent" tabIndex={0} aria-label={`CRM field, source ${source}`}>
             <Database className="size-3" />
             CRM
           </span>

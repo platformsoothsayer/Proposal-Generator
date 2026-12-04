@@ -13,7 +13,7 @@ export function LiveQuote() {
   const { routing, preflight } = ev;
   const money = (n: number) => `BHD ${formatAmount(n)}`;
   return (
-    <aside className="sticky top-[72px] space-y-3" aria-label="Live quote" data-testid="live-quote" id="tour-live-quote">
+    <aside className="space-y-3 xl:sticky xl:top-[72px]" aria-label="Live quote" data-testid="live-quote" id="tour-live-quote">
       <div className="rounded-[6px] border border-line bg-surface">
         <div className="flex items-center justify-between border-b border-line px-3 py-2">
           <h2 className="text-[14px] font-semibold">Live quote</h2>
