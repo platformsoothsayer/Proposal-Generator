@@ -1,0 +1,39 @@
+/*
+ * Brand tokens, version BT-1.0 (placeholder palette).
+ * Kalaam's real palette replaces these values. Every color in the app and the
+ * proposal document reads from these variables, so a swap here re-brands both.
+ */
+:root {
+  --brand-tokens-version: "BT-1.0";
+
+  /* Core */
+  --kt-ink: #14181d;
+  --kt-ink-2: #3b4450;
+  --kt-ink-3: #5b6573;
+  --kt-surface: #ffffff;
+  --kt-surface-2: #f4f6f8;
+  --kt-surface-3: #e9edf1;
+  --kt-border: #d5dbe1;
+  --kt-border-strong: #aab4bf;
+
+  /* Brand */
+  --kt-primary: #0d3b66;
+  --kt-primary-hover: #0a2f52;
+  --kt-primary-soft: #e6eef6;
+  --kt-accent: #0e7c86;
+  --kt-accent-soft: #e3f3f4;
+
+  /* Semantic (rule and approval states) */
+  --kt-green: #1e7b3c;
+  --kt-green-soft: #e6f4ea;
+  --kt-amber: #8a5a00;
+  --kt-amber-soft: #fff4dc;
+  --kt-orange: #b8430b;
+  --kt-orange-soft: #fdece3;
+  --kt-red: #b42318;
+  --kt-red-soft: #fdecea;
+
+  /* Document */
+  --kt-doc-rule: #c9d1d9;
+  --kt-doc-band: #f1f4f7;
+}

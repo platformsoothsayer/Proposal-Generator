@@ -1,26 +1,75 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@import "../brand/tokens.css";
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ink: var(--kt-ink);
+  --color-ink-2: var(--kt-ink-2);
+  --color-ink-3: var(--kt-ink-3);
+  --color-surface: var(--kt-surface);
+  --color-surface-2: var(--kt-surface-2);
+  --color-surface-3: var(--kt-surface-3);
+  --color-line: var(--kt-border);
+  --color-line-strong: var(--kt-border-strong);
+  --color-primary: var(--kt-primary);
+  --color-primary-hover: var(--kt-primary-hover);
+  --color-primary-soft: var(--kt-primary-soft);
+  --color-accent: var(--kt-accent);
+  --color-accent-soft: var(--kt-accent-soft);
+  --color-ok: var(--kt-green);
+  --color-ok-soft: var(--kt-green-soft);
+  --color-warn: var(--kt-amber);
+  --color-warn-soft: var(--kt-amber-soft);
+  --color-orange: var(--kt-orange);
+  --color-orange-soft: var(--kt-orange-soft);
+  --color-bad: var(--kt-red);
+  --color-bad-soft: var(--kt-red-soft);
+  --font-sans: var(--font-plex-sans), "IBM Plex Sans", system-ui, sans-serif;
+  --font-arabic: var(--font-plex-arabic), "IBM Plex Sans Arabic", var(--font-plex-sans), sans-serif;
+  --font-mono: var(--font-plex-mono), "IBM Plex Mono", ui-monospace, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  font-size: 14px;
 }
-
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--kt-surface-2);
+  color: var(--kt-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+[lang="ar"],
+.font-ar {
+  font-family: var(--font-arabic);
+}
+*:focus-visible {
+  outline: 2px solid var(--kt-accent);
+  outline-offset: 2px;
+}
+::selection {
+  background: var(--kt-primary-soft);
+}
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* driver.js tour styling to match the app */
+.driver-popover {
+  font-family: var(--font-sans);
+  border-radius: 6px;
+}
+.driver-popover-title {
+  font-size: 15px;
+}
+.driver-popover-description {
+  font-size: 14px;
+  color: var(--kt-ink-2);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
 }

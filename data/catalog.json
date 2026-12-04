@@ -6,251 +6,251 @@
   "families": {
     "DIA": {
       "name": "Managed Dedicated Internet Access",
-      "nameAr": "",
+      "nameAr": "الإنترنت المخصص المدار",
       "description": "Managed Dedicated Internet Access provides symmetrical, uncontended internet connectivity over fiber, delivered to a single customer site. Bandwidth is reserved for the customer and is not shared with other users. The service includes a public IPv4 /30 for the access link and monitoring by the Kalaam network operations center 24 hours a day, 7 days a week. Service levels follow the selected tier in the SLA annex.",
-      "descriptionAr": ""
+      "descriptionAr": "توفر خدمة الإنترنت المخصص المدار اتصالًا متماثلًا بالإنترنت غير خاضع للمشاركة عبر الألياف الضوئية، ويُسلَّم إلى موقع واحد للعميل. ويُخصص النطاق الترددي للعميل ولا يُشارك مع مستخدمين آخرين. وتشمل الخدمة كتلة عناوين IPv4 عامة بحجم /30 لوصلة النفاذ، ومراقبة من مركز عمليات الشبكة لدى كلام على مدار 24 ساعة، 7 أيام في الأسبوع. وتتبع مستويات الخدمة الفئة المختارة في ملحق اتفاقية مستوى الخدمة."
     },
     "SDW": {
       "name": "Managed SD-WAN",
-      "nameAr": "",
+      "nameAr": "خدمة SD-WAN المدارة",
       "description": "Managed SD-WAN connects customer sites over one or more underlay circuits using a next-generation secure SD-WAN edge at each site. Traffic is routed by application policy, and the network is configured and monitored from a centralized orchestrator with a single management console. Kalaam designs the policy set with the customer, deploys the edges, and manages configuration changes and software updates during the contract term.",
-      "descriptionAr": ""
+      "descriptionAr": "تربط خدمة SD-WAN المدارة مواقع العميل عبر دائرة أساسية واحدة أو أكثر، باستخدام طرف SD-WAN آمن من الجيل الجديد في كل موقع. وتُوجَّه حركة البيانات وفق سياسات التطبيقات، وتُعد الشبكة وتُراقب من منصة تنسيق مركزية ذات واجهة إدارة موحدة. وتصمم كلام مجموعة السياسات بالتعاون مع العميل، وتركّب الأطراف، وتدير تغييرات الإعدادات وتحديثات البرمجيات طوال مدة العقد."
     },
     "SIP": {
       "name": "SIP Trunk",
-      "nameAr": "",
+      "nameAr": "خط SIP Trunk",
       "description": "SIP Trunk connects the customer's SIP-enabled private branch exchange to the Kalaam voice network and to the public telephone network. Capacity is purchased as concurrent call channels, and direct dial numbers are provided in blocks. Calls are carried over an active Kalaam access circuit at the trunk site. Usage is billed per minute according to the rate card in this proposal.",
-      "descriptionAr": ""
+      "descriptionAr": "يربط خط SIP Trunk المقسم الخاص لدى العميل الداعم لبروتوكول SIP بشبكة كلام الصوتية وبشبكة الهاتف العامة. وتُشترى السعة على شكل قنوات اتصال متزامنة، وتُقدَّم أرقام الاتصال المباشر في كتل. وتُنقل المكالمات عبر دائرة نفاذ فعالة من كلام في موقع الخط. ويُحتسب الاستخدام بالدقيقة وفق جدول الأسعار الوارد في هذا العرض."
     }
   },
   "items": {
     "KT-DIA-020": {
       "name": "Managed DIA 20 Mbps",
-      "nameAr": "",
+      "nameAr": "الإنترنت المخصص المدار 20 Mbps",
       "short": "DIA 20 Mbps",
-      "shortAr": ""
+      "shortAr": "إنترنت مخصص 20 Mbps"
     },
     "KT-DIA-050": {
       "name": "Managed DIA 50 Mbps",
-      "nameAr": "",
+      "nameAr": "الإنترنت المخصص المدار 50 Mbps",
       "short": "DIA 50 Mbps",
-      "shortAr": ""
+      "shortAr": "إنترنت مخصص 50 Mbps"
     },
     "KT-DIA-100": {
       "name": "Managed DIA 100 Mbps",
-      "nameAr": "",
+      "nameAr": "الإنترنت المخصص المدار 100 Mbps",
       "short": "DIA 100 Mbps",
-      "shortAr": ""
+      "shortAr": "إنترنت مخصص 100 Mbps"
     },
     "KT-DIA-200": {
       "name": "Managed DIA 200 Mbps",
-      "nameAr": "",
+      "nameAr": "الإنترنت المخصص المدار 200 Mbps",
       "short": "DIA 200 Mbps",
-      "shortAr": ""
+      "shortAr": "إنترنت مخصص 200 Mbps"
     },
     "KT-DIA-500": {
       "name": "Managed DIA 500 Mbps",
-      "nameAr": "",
+      "nameAr": "الإنترنت المخصص المدار 500 Mbps",
       "short": "DIA 500 Mbps",
-      "shortAr": ""
+      "shortAr": "إنترنت مخصص 500 Mbps"
     },
     "KT-DIA-1G": {
       "name": "Managed DIA 1 Gbps",
-      "nameAr": "",
+      "nameAr": "الإنترنت المخصص المدار 1 Gbps",
       "short": "DIA 1 Gbps",
-      "shortAr": ""
+      "shortAr": "إنترنت مخصص 1 Gbps"
     },
     "KT-DIA-SLA-P": {
       "name": "Premium service level",
-      "nameAr": "",
+      "nameAr": "مستوى الخدمة المتميز",
       "short": "Premium SLA",
-      "shortAr": "",
+      "shortAr": "مستوى خدمة متميز",
       "description": "The Premium service level raises the availability commitment for the circuit to 99.9% per calendar month with a 4 hour restore target. It adds proactive monitoring, where the network operations center opens a fault ticket and contacts the customer when an outage is detected. Service credits apply as set out in the service level section. The charge is 15% of the term-adjusted bandwidth charge.",
-      "descriptionAr": ""
+      "descriptionAr": "يرفع مستوى الخدمة المتميز التزام التوافر الخاص بالدائرة إلى 99.9% في كل شهر ميلادي، مع مدة مستهدفة لاستعادة الخدمة قدرها 4 ساعات. ويضيف مراقبة استباقية، إذ يفتح مركز عمليات الشبكة بلاغ عطل ويتواصل مع العميل عند رصد أي انقطاع. وتُطبق أرصدة الخدمة التعويضية وفق ما هو مبين في قسم مستويات الخدمة. وتبلغ الرسوم 15% من رسوم النطاق الترددي المعدلة حسب مدة العقد."
     },
     "KT-DIA-CPE": {
       "name": "Managed router",
-      "nameAr": "",
+      "nameAr": "موجّه مدار",
       "short": "Managed router",
-      "shortAr": "",
+      "shortAr": "موجّه مدار",
       "description": "A business-grade router supplied, configured and managed by Kalaam to terminate the dedicated internet circuit at the customer site. Kalaam monitors the device, applies configuration changes on request and replaces faulty hardware under the service level for the circuit. The router remains Kalaam property and is returned at the end of the contract term.",
-      "descriptionAr": ""
+      "descriptionAr": "موجّه بمواصفات الأعمال تتولى كلام توريده وإعداده وإدارته لإنهاء دائرة الإنترنت المخصص في موقع العميل. وتراقب كلام الجهاز، وتطبق تغييرات الإعدادات عند الطلب، وتستبدل الأجهزة المعطلة ضمن مستوى الخدمة الخاص بالدائرة. ويظل الموجّه ملكًا لكلام، ويُعاد إليها عند انتهاء مدة العقد."
     },
     "KT-DIA-IP8": {
       "name": "Additional /29 IPv4 block",
-      "nameAr": "",
+      "nameAr": "كتلة عناوين IPv4 إضافية بحجم /29",
       "short": "/29 IPv4 block",
-      "shortAr": "",
+      "shortAr": "كتلة IPv4 بحجم /29",
       "description": "An additional block of eight public IPv4 addresses, of which five are usable for customer hosts, routed to the dedicated internet circuit. Address blocks are assigned from the Kalaam allocation and registered to the customer for the contract term. A maximum of four additional blocks can be ordered per site, and requests above that limit are reviewed separately.",
-      "descriptionAr": ""
+      "descriptionAr": "كتلة إضافية من ثمانية عناوين IPv4 عامة، يمكن استخدام خمسة منها لأجهزة العميل، وتُوجَّه إلى دائرة الإنترنت المخصص. وتُخصص كتل العناوين من نطاق العناوين المخصص لكلام، وتُسجل باسم العميل طوال مدة العقد. ويمكن طلب أربع كتل إضافية كحد أقصى لكل موقع، وتُدرس الطلبات التي تتجاوز هذا الحد بشكل منفصل."
     },
     "KT-DIA-DDOS": {
       "name": "DDoS protection",
-      "nameAr": "",
+      "nameAr": "الحماية من هجمات DDoS",
       "short": "DDoS protection",
-      "shortAr": "",
+      "shortAr": "حماية DDoS",
       "description": "Network-based protection against distributed denial of service attacks aimed at the customer's internet circuit. Traffic is monitored for volumetric and protocol attacks, and malicious traffic is filtered in the Kalaam network before it reaches the customer site. The customer receives a monthly report of detected events. This option is available for circuits of 100 Mbps and above.",
-      "descriptionAr": ""
+      "descriptionAr": "حماية قائمة على الشبكة من هجمات حجب الخدمة الموزعة التي تستهدف دائرة الإنترنت الخاصة بالعميل. وتُراقب حركة البيانات لرصد الهجمات الحجمية وهجمات البروتوكولات، وتُصفّى حركة البيانات الضارة داخل شبكة كلام قبل وصولها إلى موقع العميل. ويتلقى العميل تقريرًا شهريًا بالأحداث المرصودة. ويتوفر هذا الخيار للدوائر التي تبلغ سرعتها 100 Mbps فأكثر."
     },
     "KT-DIA-BKP": {
       "name": "5G wireless backup link",
-      "nameAr": "",
+      "nameAr": "وصلة احتياطية لاسلكية عبر 5G",
       "short": "5G backup",
-      "shortAr": "",
+      "shortAr": "اتصال احتياطي 5G",
       "description": "A 5G wireless link that carries internet traffic when the primary fiber circuit is unavailable. Failover to the backup link and return to the primary circuit happen automatically through the managed router or SD-WAN edge. Backup throughput depends on radio conditions at the site. A one-time charge covers the backup device and installation.",
-      "descriptionAr": ""
+      "descriptionAr": "وصلة لاسلكية عبر 5G تنقل حركة الإنترنت عندما تكون دائرة الألياف الضوئية الرئيسية غير متاحة. ويتم التحول إلى الوصلة الاحتياطية والعودة إلى الدائرة الرئيسية تلقائيًا من خلال الموجّه المدار أو طرف SD-WAN. وتعتمد سرعة الوصلة الاحتياطية على ظروف الإشارة اللاسلكية في الموقع. وتغطي رسوم لمرة واحدة جهاز الاتصال الاحتياطي وتركيبه."
     },
     "KT-DIA-BKP-NRC": {
       "name": "5G backup installation",
-      "nameAr": "",
+      "nameAr": "تركيب الاتصال الاحتياطي عبر 5G",
       "short": "5G backup installation",
-      "shortAr": "",
+      "shortAr": "تركيب الاتصال الاحتياطي 5G",
       "description": "One-time charge for the supply, installation and testing of the 5G backup device at the customer site, including antenna placement and failover testing with the primary circuit. The charge is payable once per backup link and is not subject to waiver under the standard commercial terms.",
-      "descriptionAr": ""
+      "descriptionAr": "رسوم لمرة واحدة مقابل توريد جهاز الاتصال الاحتياطي عبر 5G وتركيبه واختباره في موقع العميل، بما في ذلك تحديد موضع الهوائي واختبار التحول بين الوصلة الاحتياطية والدائرة الرئيسية. وتُدفع هذه الرسوم مرة واحدة لكل وصلة احتياطية، ولا تخضع للإعفاء بموجب الشروط التجارية القياسية."
     },
     "KT-DIA-INS": {
       "name": "Installation",
-      "nameAr": "",
+      "nameAr": "التركيب",
       "short": "Installation",
-      "shortAr": "",
+      "shortAr": "التركيب",
       "description": "One-time charge for the installation of a new dedicated internet circuit, covering the site survey, fiber termination, equipment installation, acceptance testing and handover. Under the standard commercial terms this charge is waived for a 36 month term. A bandwidth upgrade on an existing circuit does not carry an installation charge.",
-      "descriptionAr": ""
+      "descriptionAr": "رسوم لمرة واحدة مقابل تركيب دائرة إنترنت مخصص جديدة، وتشمل مسح الموقع، وإنهاء الألياف الضوئية، وتركيب المعدات، واختبارات القبول، والتسليم. وبموجب الشروط التجارية القياسية، تُعفى هذه الرسوم في حال التعاقد لمدة 36 شهرًا. ولا تترتب رسوم تركيب على ترقية النطاق الترددي لدائرة قائمة."
     },
     "KT-OFFNET": {
       "name": "Off-net last mile",
-      "nameAr": "",
+      "nameAr": "الميل الأخير خارج شبكة كلام",
       "short": "Off-net last mile",
-      "shortAr": "",
+      "shortAr": "ميل أخير خارج الشبكة",
       "description": "Access to a customer site outside the Kalaam fiber footprint, delivered over a last mile circuit from a licensed partner operator. Kalaam remains the single point of contact for ordering, fault management and billing. The monthly charge is passed through at cost and is not subject to commercial discount. Lead times are confirmed by Service Delivery.",
-      "descriptionAr": ""
+      "descriptionAr": "نفاذ إلى موقع للعميل يقع خارج نطاق شبكة الألياف الضوئية لدى كلام، ويُقدَّم عبر دائرة ميل أخير من مشغل شريك مرخص. وتظل كلام جهة الاتصال الوحيدة للطلبات وإدارة الأعطال والفوترة. وتُحمَّل الرسوم الشهرية بالتكلفة ولا تخضع للخصم التجاري. ويؤكد قسم تسليم الخدمات مدد التسليم."
     },
     "KT-OFFNET-NRC": {
       "name": "Off-net access setup",
-      "nameAr": "",
+      "nameAr": "تجهيز النفاذ خارج شبكة كلام",
       "short": "Off-net setup",
-      "shortAr": "",
+      "shortAr": "تجهيز النفاذ خارج الشبكة",
       "description": "One-time charge for ordering and commissioning the partner last mile circuit to an off-net site, including the partner connection charge and the end-to-end acceptance test. The charge is passed through and is not subject to waiver under the standard commercial terms.",
-      "descriptionAr": ""
+      "descriptionAr": "رسوم لمرة واحدة مقابل طلب دائرة الميل الأخير من المشغل الشريك وتشغيلها إلى موقع خارج شبكة كلام، بما في ذلك رسوم الربط لدى الشريك واختبار القبول من طرف إلى طرف. وتُحمَّل هذه الرسوم بالتكلفة، ولا تخضع للإعفاء بموجب الشروط التجارية القياسية."
     },
     "KT-SDW-S": {
       "name": "SD-WAN branch edge Small",
-      "nameAr": "",
+      "nameAr": "طرف SD-WAN صغير للفروع",
       "short": "Edge Small",
-      "shortAr": "",
+      "shortAr": "طرف صغير",
       "description": "A next-generation secure SD-WAN edge sized for branch sites with an underlay of up to 100 Mbps. The edge applies application-aware routing policy, builds encrypted tunnels to the other sites in the network and reports performance to the central orchestrator. Kalaam supplies, configures, monitors and replaces the device for the contract term.",
-      "descriptionAr": ""
+      "descriptionAr": "طرف SD-WAN آمن من الجيل الجديد مصمم لمواقع الفروع التي تبلغ سرعة دائرتها الأساسية 100 Mbps كحد أقصى. ويطبق الطرف سياسة توجيه تراعي التطبيقات، وينشئ أنفاقًا مشفرة إلى المواقع الأخرى في الشبكة، ويرسل تقارير الأداء إلى منصة التنسيق المركزية. وتتولى كلام توريد الجهاز وإعداده ومراقبته واستبداله طوال مدة العقد."
     },
     "KT-SDW-M": {
       "name": "SD-WAN branch edge Medium",
-      "nameAr": "",
+      "nameAr": "طرف SD-WAN متوسط للفروع",
       "short": "Edge Medium",
-      "shortAr": "",
+      "shortAr": "طرف متوسط",
       "description": "A next-generation secure SD-WAN edge sized for larger branch sites with an underlay of up to 500 Mbps. The edge applies application-aware routing policy, builds encrypted tunnels to the other sites in the network and reports performance to the central orchestrator. Kalaam supplies, configures, monitors and replaces the device for the contract term.",
-      "descriptionAr": ""
+      "descriptionAr": "طرف SD-WAN آمن من الجيل الجديد مصمم لمواقع الفروع الأكبر التي تبلغ سرعة دائرتها الأساسية 500 Mbps كحد أقصى. ويطبق الطرف سياسة توجيه تراعي التطبيقات، وينشئ أنفاقًا مشفرة إلى المواقع الأخرى في الشبكة، ويرسل تقارير الأداء إلى منصة التنسيق المركزية. وتتولى كلام توريد الجهاز وإعداده ومراقبته واستبداله طوال مدة العقد."
     },
     "KT-SDW-L": {
       "name": "SD-WAN hub edge Large",
-      "nameAr": "",
+      "nameAr": "طرف SD-WAN كبير للموقع المحوري",
       "short": "Hub edge Large",
-      "shortAr": "",
+      "shortAr": "طرف محوري كبير",
       "description": "A next-generation secure SD-WAN edge sized for hub and data center sites with an underlay of up to 2 Gbps. The hub edge aggregates tunnels from branch sites and applies central routing and security policy. Every SD-WAN network in this proposal has exactly one hub. Kalaam supplies, configures, monitors and replaces the device for the contract term.",
-      "descriptionAr": ""
+      "descriptionAr": "طرف SD-WAN آمن من الجيل الجديد مصمم للمواقع المحورية ومراكز البيانات التي تبلغ سرعة دائرتها الأساسية 2 Gbps كحد أقصى. ويجمّع الطرف المحوري الأنفاق القادمة من مواقع الفروع، ويطبق سياسات التوجيه والأمن المركزية. ولكل شبكة SD-WAN في هذا العرض موقع محوري واحد فقط. وتتولى كلام توريد الجهاز وإعداده ومراقبته واستبداله طوال مدة العقد."
     },
     "KT-SDW-SEC-S": {
       "name": "Integrated security, Small edge",
-      "nameAr": "",
+      "nameAr": "الأمن المدمج، طرف صغير",
       "short": "Security Small",
-      "shortAr": "",
+      "shortAr": "أمن صغير",
       "description": "Security functions running on the SD-WAN edge: a stateful firewall, intrusion prevention and web filtering by category. Policies are defined with the customer during onboarding and are managed centrally from the orchestrator. Kalaam applies signature updates and processes policy change requests. The option is priced per site and matches the size of the edge at that site.",
-      "descriptionAr": ""
+      "descriptionAr": "وظائف أمنية تعمل على طرف SD-WAN، وتشمل جدار حماية يتتبع حالة الاتصالات، ومنع التسلل، وتصفية الويب حسب الفئة. وتُحدد السياسات بالتعاون مع العميل خلال مرحلة الضم، وتُدار مركزيًا من منصة التنسيق. وتتولى كلام تطبيق تحديثات التواقيع ومعالجة طلبات تغيير السياسات. ويُسعَّر هذا الخيار لكل موقع، ويتوافق مع حجم الطرف المركّب في ذلك الموقع."
     },
     "KT-SDW-SEC-M": {
       "name": "Integrated security, Medium edge",
-      "nameAr": "",
+      "nameAr": "الأمن المدمج، طرف متوسط",
       "short": "Security Medium",
-      "shortAr": "",
+      "shortAr": "أمن متوسط",
       "description": "Security functions running on the SD-WAN edge: a stateful firewall, intrusion prevention and web filtering by category. Policies are defined with the customer during onboarding and are managed centrally from the orchestrator. Kalaam applies signature updates and processes policy change requests. The option is priced per site and matches the size of the edge at that site.",
-      "descriptionAr": ""
+      "descriptionAr": "وظائف أمنية تعمل على طرف SD-WAN، وتشمل جدار حماية يتتبع حالة الاتصالات، ومنع التسلل، وتصفية الويب حسب الفئة. وتُحدد السياسات بالتعاون مع العميل خلال مرحلة الضم، وتُدار مركزيًا من منصة التنسيق. وتتولى كلام تطبيق تحديثات التواقيع ومعالجة طلبات تغيير السياسات. ويُسعَّر هذا الخيار لكل موقع، ويتوافق مع حجم الطرف المركّب في ذلك الموقع."
     },
     "KT-SDW-SEC-L": {
       "name": "Integrated security, Large edge",
-      "nameAr": "",
+      "nameAr": "الأمن المدمج، طرف كبير",
       "short": "Security Large",
-      "shortAr": "",
+      "shortAr": "أمن كبير",
       "description": "Security functions running on the SD-WAN edge: a stateful firewall, intrusion prevention and web filtering by category. Policies are defined with the customer during onboarding and are managed centrally from the orchestrator. Kalaam applies signature updates and processes policy change requests. The option is priced per site and matches the size of the edge at that site.",
-      "descriptionAr": ""
+      "descriptionAr": "وظائف أمنية تعمل على طرف SD-WAN، وتشمل جدار حماية يتتبع حالة الاتصالات، ومنع التسلل، وتصفية الويب حسب الفئة. وتُحدد السياسات بالتعاون مع العميل خلال مرحلة الضم، وتُدار مركزيًا من منصة التنسيق. وتتولى كلام تطبيق تحديثات التواقيع ومعالجة طلبات تغيير السياسات. ويُسعَّر هذا الخيار لكل موقع، ويتوافق مع حجم الطرف المركّب في ذلك الموقع."
     },
     "KT-SDW-ORC": {
       "name": "Orchestration and customer portal",
-      "nameAr": "",
+      "nameAr": "التنسيق المركزي وبوابة العميل",
       "short": "Orchestration",
-      "shortAr": "",
+      "shortAr": "التنسيق المركزي",
       "description": "Central orchestration for the customer's SD-WAN network, including the management console, policy templates, reporting on application performance and a read-only customer portal. The orchestration charge applies once per customer, regardless of the number of sites. Kalaam operates the orchestrator and keeps its software current during the contract term.",
-      "descriptionAr": ""
+      "descriptionAr": "تنسيق مركزي لشبكة SD-WAN الخاصة بالعميل، ويشمل واجهة الإدارة، ونماذج السياسات، وتقارير أداء التطبيقات، وبوابة للعميل بصلاحية الاطلاع فقط. وتُطبق رسوم التنسيق مرة واحدة لكل عميل بصرف النظر عن عدد المواقع. وتتولى كلام تشغيل منصة التنسيق وتحديث برمجياتها بانتظام طوال مدة العقد."
     },
     "KT-SDW-BYO": {
       "name": "Customer-provided underlay management",
-      "nameAr": "",
+      "nameAr": "إدارة الدائرة الأساسية المقدمة من العميل",
       "short": "BYO underlay management",
-      "shortAr": "",
+      "shortAr": "إدارة دائرة العميل الأساسية",
       "description": "Management of an internet circuit supplied by the customer or a third party and used as the SD-WAN underlay at a site. Kalaam monitors the underlay from the SD-WAN edge and raises faults with the customer. No availability service level applies to the overlay at a site that relies only on a customer-provided underlay.",
-      "descriptionAr": ""
+      "descriptionAr": "إدارة دائرة إنترنت يوفرها العميل أو طرف ثالث، وتُستخدم كدائرة أساسية لشبكة SD-WAN في أحد المواقع. وتراقب كلام الدائرة الأساسية من طرف SD-WAN، وتبلغ العميل بالأعطال. ولا ينطبق أي مستوى خدمة للتوافر على الشبكة التراكبية في الموقع الذي يعتمد فقط على دائرة أساسية مقدمة من العميل."
     },
     "KT-SDW-ONB": {
       "name": "SD-WAN site onboarding",
-      "nameAr": "",
+      "nameAr": "ضم الموقع إلى شبكة SD-WAN",
       "short": "Site onboarding",
-      "shortAr": "",
+      "shortAr": "ضم الموقع",
       "description": "One-time charge per site for SD-WAN onboarding: policy design workshop, edge staging, installation, tunnel activation, migration support and acceptance testing. Onboarding starts once the underlay at the site is live. This charge is not waived under the standard commercial terms, regardless of the contract term.",
-      "descriptionAr": ""
+      "descriptionAr": "رسوم لمرة واحدة لكل موقع مقابل ضمه إلى شبكة SD-WAN، وتشمل ورشة عمل لتصميم السياسات، وتجهيز الطرف مسبقًا، والتركيب، وتفعيل الأنفاق، ودعم الترحيل، واختبارات القبول. ويبدأ الضم بعد تشغيل الدائرة الأساسية في الموقع. ولا تُعفى هذه الرسوم بموجب الشروط التجارية القياسية، بصرف النظر عن مدة العقد."
     },
     "KT-SDW-BND": {
       "name": "SD-WAN and DIA bundle",
-      "nameAr": "",
+      "nameAr": "باقة SD-WAN والإنترنت المخصص",
       "short": "SD-WAN and DIA bundle",
-      "shortAr": "",
+      "shortAr": "باقة SD-WAN والإنترنت المخصص",
       "description": "A bundle reduction of 7% of the term-adjusted SD-WAN edge charges, applied automatically when at least three SD-WAN sites use a Kalaam dedicated internet circuit as the underlay, either in this proposal or in the existing services. The bundle is part of the price book and does not require approval.",
-      "descriptionAr": ""
+      "descriptionAr": "تخفيض ضمن باقة بنسبة 7% من رسوم أطراف SD-WAN المعدلة حسب مدة العقد، ويُطبق تلقائيًا عندما يستخدم ثلاثة مواقع SD-WAN على الأقل دائرة إنترنت مخصص من كلام كدائرة أساسية، سواء ضمن هذا العرض أو ضمن الخدمات القائمة. وتُعد هذه الباقة جزءًا من دليل الأسعار ولا تتطلب موافقة."
     },
     "KT-SIP-CH": {
       "name": "SIP Trunk channels",
-      "nameAr": "",
+      "nameAr": "قنوات خط SIP Trunk",
       "short": "SIP channels",
-      "shortAr": "",
+      "shortAr": "قنوات SIP",
       "description": "Concurrent call channels on the SIP Trunk. Each channel carries one call at a time, inbound or outbound. Channels are sold in multiples of ten and are priced by tier: 10 to 29 channels, 30 to 59 channels, and 60 channels or more. The tier is set by the total number of channels on the trunk.",
-      "descriptionAr": ""
+      "descriptionAr": "قنوات اتصال متزامنة على خط SIP Trunk. وتحمل كل قناة مكالمة واحدة في الوقت نفسه، واردة أو صادرة. وتُباع القنوات بمضاعفات العشرة، وتُسعَّر حسب الفئة: من 10 إلى 29 قناة، ومن 30 إلى 59 قناة، و60 قناة فأكثر. وتُحدد الفئة وفق إجمالي عدد القنوات على الخط."
     },
     "KT-SIP-DID10": {
       "name": "Block of 10 direct dial numbers",
-      "nameAr": "",
+      "nameAr": "كتلة من 10 أرقام اتصال مباشر",
       "short": "10 DID numbers",
-      "shortAr": "",
+      "shortAr": "10 أرقام اتصال مباشر",
       "description": "A block of ten consecutive Bahrain direct dial numbers assigned to the SIP Trunk. Numbers can be routed to extensions on the customer's private branch exchange. Number blocks are allocated from the Kalaam numbering range and remain assigned to the customer for the contract term, subject to the numbering rules of the regulator.",
-      "descriptionAr": ""
+      "descriptionAr": "كتلة من عشرة أرقام اتصال مباشر بحرينية متتالية مخصصة لخط SIP Trunk. ويمكن توجيه الأرقام إلى التحويلات الداخلية على المقسم الخاص لدى العميل. وتُخصص كتل الأرقام من نطاق الترقيم الخاص بكلام، وتظل مخصصة للعميل طوال مدة العقد، مع مراعاة قواعد الترقيم الصادرة عن الجهة التنظيمية."
     },
     "KT-SIP-DID100": {
       "name": "Block of 100 direct dial numbers",
-      "nameAr": "",
+      "nameAr": "كتلة من 100 رقم اتصال مباشر",
       "short": "100 DID numbers",
-      "shortAr": "",
+      "shortAr": "100 رقم اتصال مباشر",
       "description": "A block of one hundred consecutive Bahrain direct dial numbers assigned to the SIP Trunk. Numbers can be routed to extensions on the customer's private branch exchange, and the block can receive numbers ported from another operator. Numbers remain assigned to the customer for the contract term, subject to the numbering rules of the regulator.",
-      "descriptionAr": ""
+      "descriptionAr": "كتلة من مائة رقم اتصال مباشر بحريني متتالية مخصصة لخط SIP Trunk. ويمكن توجيه الأرقام إلى التحويلات الداخلية على المقسم الخاص لدى العميل، كما يمكن أن تستقبل الكتلة أرقامًا منقولة من مشغل آخر. وتظل الأرقام مخصصة للعميل طوال مدة العقد، مع مراعاة قواعد الترقيم الصادرة عن الجهة التنظيمية."
     },
     "KT-SIP-SET": {
       "name": "SIP Trunk setup",
-      "nameAr": "",
+      "nameAr": "تجهيز خط SIP Trunk",
       "short": "Trunk setup",
-      "shortAr": "",
+      "shortAr": "تجهيز الخط",
       "description": "One-time charge for configuring the SIP Trunk on the Kalaam voice network, interoperability testing with the customer's private branch exchange, number routing and acceptance testing. The charge applies once per trunk and is not subject to waiver under the standard commercial terms.",
-      "descriptionAr": ""
+      "descriptionAr": "رسوم تُدفع لمرة واحدة مقابل إعداد خط SIP Trunk على شبكة كلام الصوتية، وإجراء اختبار التوافق التشغيلي مع المقسم الخاص لدى العميل، وتهيئة توجيه الأرقام، وإجراء اختبارات القبول. وتُطبق هذه الرسوم مرة واحدة فقط لكل خط، ولا تخضع للإعفاء بموجب الشروط التجارية القياسية."
     },
     "KT-SIP-PORT": {
       "name": "Number porting",
-      "nameAr": "",
+      "nameAr": "نقل الأرقام",
       "short": "Number porting",
-      "shortAr": "",
+      "shortAr": "نقل الأرقام",
       "description": "One-time charge per number for porting an existing telephone number from another operator to the Kalaam SIP Trunk. Kalaam submits the porting request, coordinates the cutover date with the losing operator and tests inbound calls after the port. Ported numbers must fit within the direct dial capacity on the trunk.",
-      "descriptionAr": ""
+      "descriptionAr": "رسوم لمرة واحدة عن كل رقم مقابل نقل رقم هاتف قائم من مشغل آخر إلى خط SIP Trunk لدى كلام. وتتولى كلام تقديم طلب النقل، وتنسيق موعد التحويل مع المشغل الذي سيُنقل منه الرقم، واختبار المكالمات الواردة بعد النقل. ويجب أن تقع الأرقام المنقولة ضمن سعة الاتصال المباشر المتاحة على الخط."
     }
   }
 }

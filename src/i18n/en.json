@@ -1,0 +1,278 @@
+{
+  "common": {
+    "and": "and",
+    "listSeparator": ", ",
+    "currency": "BHD",
+    "months": "months",
+    "perMonth": "per month",
+    "workingDays": "working days",
+    "notApplicable": "Not applicable",
+    "yes": "Yes",
+    "no": "No",
+    "block": "Block",
+    "building": "Building",
+    "road": "Road",
+    "kingdom": "Kingdom of Bahrain",
+    "onNet": "On-net",
+    "offNet": "Off-net",
+    "unknownCoverage": "To be confirmed",
+    "hub": "Hub",
+    "branch": "Branch",
+    "existing": "Existing",
+    "toBeSupplied": "[to be supplied]"
+  },
+  "company": {
+    "name": "Kalaam Telecom Bahrain B.S.C. (c)",
+    "address": "Almoayyed Tower, 6th floor, Seef District, Manama, Kingdom of Bahrain",
+    "phone": "Telephone +973 1610 0100",
+    "cr": "CR number",
+    "vat": "VAT account number"
+  },
+  "cover": {
+    "kicker": "Commercial proposal",
+    "titlePattern": "Proposal for {services}",
+    "service": {
+      "DIA": "Managed Internet Services",
+      "SDW": "Managed SD-WAN",
+      "SIP": "SIP Voice Services"
+    },
+    "preparedFor": "Prepared for",
+    "reference": "Proposal reference",
+    "version": "Version",
+    "issueDate": "Issue date",
+    "validUntil": "Valid until",
+    "preparedBy": "Prepared by",
+    "preparedByRole": "Account Manager, Enterprise Sales",
+    "confidential": "Confidential. Prepared for the named customer only."
+  },
+  "toc": {
+    "title": "Contents"
+  },
+  "sections": {
+    "letter": "Cover letter",
+    "summary": "Executive summary",
+    "requirements": "Your requirements",
+    "solution": "Proposed solution",
+    "sites": "Site schedule",
+    "sla": "Service levels",
+    "commercial": "Commercial summary",
+    "plan": "Implementation plan",
+    "terms": "Terms and conditions",
+    "acceptance": "Acceptance"
+  },
+  "letter": {
+    "date": "Date",
+    "salutation": "Dear {name},",
+    "subject": "Subject: {opportunity}",
+    "closing": "Yours sincerely,",
+    "signatureRole": "Account Manager, Enterprise Sales",
+    "noteTitle": "A note from your account manager",
+    "new": {
+      "standard": "Thank you for the opportunity to support {customer}. This proposal sets out the services we recommend for your requirements, the service levels that apply, and the commercial terms for a {term} month agreement. Every price in this document is taken from the current Kalaam price book and every term from our approved clause library, so the document can be accepted as it stands. Your account team is available to walk through the proposal with you and to arrange a site survey at a time that suits you.",
+      "concise": "Thank you for considering Kalaam for {customer}. Please find our proposal for {serviceList} on a {term} month term. The commercial summary in section 8 shows the monthly and one-time charges, and section 11 contains the acceptance form. We would be glad to arrange a short call to answer any questions."
+    },
+    "expansion": {
+      "standard": "Thank you for your continued trust in Kalaam since {since}. This proposal extends the services that {customer} already uses with {serviceList} across {siteCount} sites. It reuses your existing Kalaam circuits where they are suitable, and it sets out the service levels, delivery plan and commercial terms for a {term} month agreement. Your account team will coordinate delivery with your IT team site by site.",
+      "concise": "Thank you for working with Kalaam since {since}. Please find our proposal to extend your network with {serviceList} across {siteCount} sites on a {term} month term. The site schedule in section 6 and the implementation plan in section 9 show how each site will be delivered."
+    },
+    "renewal": {
+      "standard": "Thank you for choosing Kalaam since {since}. Your current agreement is approaching its end date, and this proposal renews your services for a further {term} months. It also includes the changes we discussed: {serviceList}. Renewed services continue without interruption, and new services are delivered on the plan in section 9.",
+      "concise": "Thank you for your continued partnership since {since}. This proposal renews your services for {term} months and adds {serviceList}. Existing services continue without interruption."
+    }
+  },
+  "summary": {
+    "new": {
+      "standard": "{customer} needs {needSummary}. Kalaam proposes {serviceList} at {siteCount} site(s), delivered over the Kalaam network with a {slaTier} service level and monitored 24 hours a day by the Kalaam network operations center. The proposal covers a {term} month term with fixed monthly charges, and all charges are shown before and after VAT.",
+      "outcomes": "This proposal gives {customer} {needSummary}. The solution combines {serviceList} at {siteCount} site(s) with a {slaTier} service level. Charges are fixed for the {term} month term and are shown before and after VAT in the commercial summary."
+    },
+    "expansion": {
+      "standard": "{customer} needs {needSummary}. Kalaam proposes {serviceList} across {siteCount} sites, managed centrally and monitored 24 hours a day by the Kalaam network operations center. Existing Kalaam circuits are reused where suitable. The proposal covers a {term} month term with a {slaTier} service level on the access circuits.",
+      "outcomes": "This proposal gives {customer} {needSummary}. The solution brings {siteCount} sites onto {serviceList}, with central management and a {slaTier} service level on the access circuits, for a {term} month term."
+    },
+    "renewal": {
+      "standard": "{customer} needs {needSummary}. Kalaam proposes to renew the existing services and to add {serviceList} at {siteCount} site(s), with a {slaTier} service level. The proposal covers a {term} month term, and renewed services continue without interruption.",
+      "outcomes": "This proposal renews the services of {customer} for {term} months and delivers {needSummary}. It includes {serviceList} at {siteCount} site(s) with a {slaTier} service level."
+    },
+    "need": {
+      "dia": "dedicated internet access",
+      "resilience": "a backup path if the primary circuit fails",
+      "security": "protection against network attacks",
+      "network": "one secure network across its sites with central management",
+      "voice": "business voice over SIP with number porting",
+      "upgrade": "more bandwidth on its existing circuit"
+    },
+    "keyFigures": "Key figures",
+    "monthly": "Monthly charges excl. VAT",
+    "oneTime": "One-time charges excl. VAT",
+    "tcv": "Total contract value incl. VAT"
+  },
+  "requirements": {
+    "intro": "The requirements below were captured from your request and confirmed in the configuration of this proposal.",
+    "sites": "{count} site(s): {names}",
+    "bandwidth": "Dedicated internet at {bandwidth} at {site}",
+    "upgrade": "Upgrade of the existing circuit at {site} from {from} to {to}",
+    "continue": "Renewal of the existing circuit at {site} at {bandwidth}",
+    "resilience": "5G wireless backup at {site}",
+    "ddos": "DDoS protection at {site}",
+    "ipBlocks": "{count} additional /29 IPv4 block(s) at {site}",
+    "network": "One managed SD-WAN network across {count} sites with central orchestration, hub at {hub}",
+    "security": "Firewall, intrusion prevention and web filtering at {count} site(s)",
+    "voice": "SIP Trunk with {channels} concurrent call channels",
+    "numbers": "{numbers} new direct dial numbers",
+    "porting": "Porting of {count} existing numbers",
+    "sla": "{tier} service level",
+    "term": "{term} month contract term"
+  },
+  "solution": {
+    "intro": "Each service below is described with the approved product text and the options selected for this proposal.",
+    "options": "Selected options",
+    "diagram": "Solution overview",
+    "diagramDia": "Internet access with backup path",
+    "diagramSdwan": "SD-WAN topology",
+    "diagramSip": "Voice path",
+    "customerSite": "Customer site",
+    "kalaamNetwork": "Kalaam network",
+    "internet": "Internet",
+    "fiber": "Fiber",
+    "backup5g": "5G backup",
+    "offNetLink": "Partner last mile",
+    "pbx": "Customer PBX",
+    "sipTrunk": "SIP Trunk",
+    "voiceNetwork": "Kalaam voice network",
+    "pstn": "Public telephone network",
+    "orchestrator": "Orchestrator"
+  },
+  "sites": {
+    "intro": "Lead times are standard working days from order acceptance and are confirmed after the site survey.",
+    "colSite": "Site",
+    "colAddress": "Address",
+    "colBlock": "Block",
+    "colCoverage": "Coverage",
+    "colServices": "Services",
+    "colBandwidth": "Bandwidth",
+    "colEdge": "Edge",
+    "colLeadTime": "Lead time",
+    "existingUnderlay": "Existing {bandwidth}"
+  },
+  "sla": {
+    "label": "Service level terms per Kalaam SLA annex, version shown in footer.",
+    "colTier": "Service level",
+    "colAvailability": "Monthly availability",
+    "colRestore": "Restore target",
+    "colSupport": "Support hours",
+    "colMonitoring": "Monitoring",
+    "standard": "Standard",
+    "premium": "Premium",
+    "hours8": "8 hours",
+    "hours4": "4 hours",
+    "support247": "24 hours, 7 days",
+    "monitoringStandard": "Network operations center monitoring",
+    "monitoringPremium": "Proactive monitoring with customer notification",
+    "appliesTo": "Applies to",
+    "creditsTitle": "Service credits",
+    "creditsIntro": "Service credits are a percentage of the monthly charge for the affected service in the month of the shortfall.",
+    "colBand": "Monthly availability",
+    "colCredit": "Service credit",
+    "premiumBand1": "Below 99.9% to 99.5%",
+    "premiumBand2": "Below 99.5% to 99.0%",
+    "premiumBand3": "Below 99.0%",
+    "standardBand1": "Below 99.5% to 99.0%",
+    "standardBand2": "Below 99.0%",
+    "cap": "Maximum credit per month",
+    "byoNote": "Sites that use a customer-provided underlay have no availability service level on the SD-WAN overlay. Kalaam monitors these sites and raises faults with the customer.",
+    "sdwanNote": "The SD-WAN overlay follows the service level of the Kalaam access circuit at each site.",
+    "sipNote": "The SIP Trunk follows the service level of the Kalaam access circuit at the trunk site."
+  },
+  "commercial": {
+    "recurringTitle": "Monthly recurring charges",
+    "oneTimeTitle": "One-time charges",
+    "colCode": "Code",
+    "colDescription": "Description",
+    "colSite": "Site",
+    "colQty": "Qty",
+    "colUnit": "Unit price",
+    "colAmount": "Amount",
+    "subtotal": "Monthly subtotal",
+    "discount": "Commercial discount ({pct})",
+    "netMrc": "Net monthly charges excl. VAT",
+    "vat": "VAT 10%",
+    "totalMonthly": "Total per month incl. VAT",
+    "nrcTotal": "One-time charges excl. VAT",
+    "nrcVat": "VAT 10%",
+    "nrcInclVat": "One-time charges incl. VAT",
+    "waived": "Waived",
+    "waivedAuto": "Waived for a 36 month term",
+    "waivedApproved": "Waived, approved for a 24 month term",
+    "allSites": "All sites",
+    "termPrice": "{term} month price",
+    "lineType": {
+      "New": "New",
+      "Upgrade": "Upgrade",
+      "Continue": "Continued",
+      "Waived": "Waived",
+      "Bundle": "Bundle",
+      "Discount": "Discount"
+    },
+    "offnetNote": "Off-net last mile charges are passed through and are not discounted.",
+    "contractTitle": "Contract summary",
+    "term": "Contract term",
+    "netMonthly": "Net monthly charges excl. VAT",
+    "oneTime": "One-time charges excl. VAT",
+    "tcvExVat": "Total contract value excl. VAT",
+    "tcvVat": "VAT on total contract value",
+    "tcvInclVat": "Total contract value incl. VAT",
+    "rateCardTitle": "SIP usage rate card",
+    "rateCardIntro": "Usage is billed per minute in addition to the monthly charges and is not included in the totals above. VAT applies.",
+    "colDestination": "Destination",
+    "colRate": "Rate per minute",
+    "rate": {
+      "onnet": "Calls between Kalaam numbers",
+      "nationalFixed": "National fixed",
+      "nationalMobile": "National mobile",
+      "gcc": "GCC countries",
+      "international": "Other international"
+    },
+    "free": "Free",
+    "from": "From {rate}",
+    "publishedRateCard": "Per the published rate card"
+  },
+  "plan": {
+    "intro": "The timeline shows standard lead times in working days from order acceptance for each site. Dates are confirmed after the site survey.",
+    "colSite": "Site",
+    "colMilestones": "Milestones",
+    "milestoneSurvey": "Site survey",
+    "milestoneAccess": "Access circuit",
+    "milestoneUpgrade": "Bandwidth upgrade",
+    "milestoneSdwan": "SD-WAN onboarding",
+    "milestoneSip": "SIP Trunk",
+    "milestonePorting": "Number porting",
+    "milestoneContinue": "Service continues",
+    "days": "Working days",
+    "legendAccess": "Access",
+    "legendOverlay": "Overlay and voice"
+  },
+  "terms": {
+    "intro": "The following standard terms from the Kalaam clause library apply to this proposal."
+  },
+  "acceptance": {
+    "intro": "To accept this proposal, please sign below and return a copy to your account manager before the validity date.",
+    "forCustomer": "For the customer",
+    "forKalaam": "For Kalaam Telecom Bahrain B.S.C. (c)",
+    "name": "Name",
+    "title": "Title",
+    "signature": "Signature",
+    "date": "Date",
+    "stamp": "Company stamp",
+    "documentControl": "Document control",
+    "fingerprint": "Document fingerprint",
+    "priceBook": "Price book"
+  },
+  "footer": {
+    "page": "Page {page} of {total}",
+    "template": "Template",
+    "clauses": "Clause library",
+    "confidential": "Confidential",
+    "demo": "Demonstration document. Illustrative prices.",
+    "watermark": "DEMONSTRATION"
+  }
+}
