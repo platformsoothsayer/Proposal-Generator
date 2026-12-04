@@ -161,8 +161,8 @@ export function StepGenerate() {
   useEffect(() => {
     if (!generated || !latest) return;
     const missing = langs.some((l) => !cachedPdf(latest.fingerprint, l));
-    if (missing) void run(false);
-    else setStage("done");
+    const t = setTimeout(() => (missing ? void run(false) : setStage("done")), 0);
+    return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [generated, latest?.fingerprint, params]);
 
@@ -222,6 +222,8 @@ export function StepGenerate() {
                 <>
                   Active time <strong>{formatDuration(latest.timer.activeSeconds)}</strong> {latest.timer.underTarget ? <Badge tone="ok">Under 2 min</Badge> : <Badge tone="orange">Over 2 min</Badge>}
                 </>
+              ) : p.timer.stoppedAt ? (
+                "Not timed (Scope example)"
               ) : (
                 "Stopwatch running"
               )}

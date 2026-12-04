@@ -20,13 +20,8 @@ function DiscountScale({ value }: { value: number }) {
   const { p } = useWizard();
   const bands = [...p.matrix.discountBands].sort((a, b) => a.maxBp - b.maxBp);
   const colors = ["bg-ok", "bg-warn", "bg-orange"];
-  let prev = 0;
-  const segs = bands.map((b, i) => {
-    const seg = { from: prev, to: b.maxBp, label: i === 0 ? "No approval" : b.roles.includes("cco") ? "CCO and Finance" : "Head of Enterprise Sales", color: colors[i] ?? "bg-orange" };
-    prev = b.maxBp;
-    return seg;
-  });
-  segs.push({ from: prev, to: SCALE_MAX, label: "Non-standard", color: "bg-bad" });
+  const segs = bands.map((b, i) => ({ from: i === 0 ? 0 : bands[i - 1].maxBp, to: b.maxBp, label: i === 0 ? "No approval" : b.roles.includes("cco") ? "CCO and Finance" : "Head of Enterprise Sales", color: colors[i] ?? "bg-orange" }));
+  segs.push({ from: bands[bands.length - 1].maxBp, to: SCALE_MAX, label: "Non-standard", color: "bg-bad" });
   return (
     <div className="pt-2" aria-hidden>
       <div className="relative flex h-3 overflow-hidden rounded-full">

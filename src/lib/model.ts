@@ -102,6 +102,8 @@ export interface Proposal {
   signatory: string | null;
   lostReason: string | null;
   intake: IntakeRecord | null;
+  /** Set on proposals created by a Scope page "Show me" link. Excluded from analytics. */
+  showcaseKey?: string;
 }
 
 export const LOST_REASONS = ["Price", "Chose another operator", "Project cancelled", "Budget not approved", "No decision", "Coverage or lead time"] as const;

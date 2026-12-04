@@ -90,6 +90,12 @@ export function WizardShell({ children }: { children: React.ReactNode }) {
     if (!p.timer.stoppedAt) setActive(p.id);
   }, [p.id, p.timer.stoppedAt, setActive]);
   useEffect(() => {
+    if (params.get("tour") === "1") {
+      const t = setTimeout(() => startWizardTour(), 400);
+      return () => clearTimeout(t);
+    }
+  }, [params]);
+  useEffect(() => {
     const focus = params.get("focus");
     if (!focus) return;
     const site = params.get("site");

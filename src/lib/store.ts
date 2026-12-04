@@ -52,6 +52,7 @@ interface Data {
 interface Actions {
   setRole(role: Role): void;
   startProposal(input: ProposalInput, origin: Proposal["origin"], intake?: Proposal["intake"]): string;
+  insertShowcase(key: string, build: (id: string, seq: number) => Proposal): string;
   updateDraft(id: string, input: ProposalInput, change?: { field: string; from: string; to: string }): void;
   refreshCrm(id: string): void;
   recordFirstPreflight(id: string): void;
@@ -113,6 +114,15 @@ export const useStudio = create<StudioState>()(
           const id = `P${s.nextSeq}`;
           const p = wf.createProposal({ id, seq: s.nextSeq, input, origin, matrix: s.matrix, env: env(), intake });
           set({ proposals: [p, ...s.proposals], nextSeq: s.nextSeq + 1, activeProposalId: id });
+          return id;
+        },
+        insertShowcase: (key, build) => {
+          const s = get();
+          const existing = s.proposals.find((p) => p.showcaseKey === key);
+          if (existing) return existing.id;
+          const id = `P${s.nextSeq}`;
+          const p = { ...build(id, s.nextSeq), showcaseKey: key };
+          set({ proposals: [p, ...s.proposals], nextSeq: s.nextSeq + 1 });
           return id;
         },
         updateDraft: (id, input, change) => mutate(id, (p) => wf.updateDraft(p, input, env(), change)),
