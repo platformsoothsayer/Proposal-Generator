@@ -7,8 +7,12 @@ export async function switchRole(page: Page, role: string) {
   await expect(page.getByTestId("role-switcher")).toBeVisible();
 }
 
+/** Clicks Next and waits for the wizard to reach the following step (robust over a real network). */
 export async function next(page: Page) {
+  const current = Number(new URL(page.url()).searchParams.get("step") ?? 1);
   await page.getByTestId("next").click();
+  await page.waitForURL((u) => Number(u.searchParams.get("step")) === current + 1);
+  await expect(page.getByTestId(`step-${current + 1}`)).toHaveAttribute("aria-current", "step");
 }
 
 /** Collects console errors and page errors for the whole test. */

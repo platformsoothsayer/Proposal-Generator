@@ -58,4 +58,21 @@ Judgment calls made while building Kalaam Proposal Studio, with the reason for e
 
 ## Deploy and verification
 
-Filled in after the production deploy. See "Production timings" below.
+| # | Decision or finding | Detail |
+|---|---|---|
+| 40 | Production URL: https://kalaam-proposal-studio.vercel.app (Vercel project `kalaam-proposal-studio`). | Deployment Protection (Vercel Authentication) was on for all deployments when the project was created. The owner turned it off for production before verification, so the URL works for anyone with the link. |
+| 41 | **First production deploy failed PDF rendering:** `@sparticuz/chromium/bin` was not traced into the function. Fixed by adding `./node_modules/@sparticuz/chromium/bin/**/*` to `outputFileTracingIncludes` for `/api/pdf` (first attempt, no switch to `chromium-min` needed). | Found by running the golden PDF check against production. Local builds use a local Chrome, so the issue only shows on Vercel. |
+| 42 | The fix was deployed through the Vercel REST API (file upload plus `POST /v13/deployments`), because the access token available in the build sandbox is team-scoped and the Vercel CLI refuses to run without a user account. The result is the same production deployment. `vercel deploy --prod` works normally with a personal login. | Deploy mechanics only. |
+| 43 | The Playwright `next()` helper waits for the step URL to change. Over a real network, a second click could fire before the next step rendered. | Test robustness. The product behavior was correct. |
+
+### Production timings (warm and cold PDF requests)
+
+Measured with `scripts/golden-check.mjs` against the production URL on 4 December 2026, end to end from the client (server render time in brackets):
+
+| Request | Time |
+|---|---|
+| Cold (first request after deploy, Scenario A English) | 5.9 s (5.2 s server, includes Chromium decompression and launch) |
+| Warm, English | 0.57 to 0.65 s (0.48 to 0.51 s server) |
+| Warm, Arabic | 0.63 to 1.14 s (0.52 to 0.60 s server) |
+
+All six production PDFs (three scenarios, English and Arabic) contain every golden total, the fingerprint, the template version, the page numbering and the demonstration footer. The English PDFs contain no em dashes, en dashes or semicolons. The full Playwright suite (7 tests) passes against production, and Lighthouse accessibility is 100 on Home, 100 on wizard step 1 and 96 on wizard step 5.
