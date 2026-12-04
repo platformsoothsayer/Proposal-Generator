@@ -1,0 +1,49 @@
+{
+  "departments": [
+    {
+      "id": "enterprise-sales", "name": "Enterprise Sales", "who": "Account managers", "signoffRole": "account-manager",
+      "owns": "Uses the tool end to end. Accepts the flow and the 2-minute target.",
+      "checklist": ["Scenario A run end to end from a CRM opportunity", "Standard proposal produced in under 2 minutes of active time", "Locked CRM fields and correction route understood", "Assisted intake reviewed with a real customer email", "Revision after sending creates the next major version"]
+    },
+    {
+      "id": "sales-leadership", "name": "Sales Leadership", "who": "Head of Enterprise Sales, Chief Commercial Officer", "signoffRole": "head-enterprise-sales",
+      "owns": "Approves discounts and waivers. Accepts the approval matrix and inbox.",
+      "checklist": ["Discount bands confirmed: 5%, 12% and 20%", "Installation waiver rule at 24 months confirmed", "Approvals inbox and change request flow tested", "Carry-forward of unchanged approvals accepted", "4 business hour turnaround target agreed"]
+    },
+    {
+      "id": "sales-operations", "name": "Sales Operations and Bid Desk", "who": "Catalogue, price book, rules and templates owners", "signoffRole": "sales-operations",
+      "owns": "Owns the catalogue, price book, rules and templates in the tool. Accepts the admin screens and change logging.",
+      "checklist": ["Price book PB-2026.4 loaded and verified line by line", "Approval matrix thresholds editable with change log", "Rules R01 to R20 reviewed with owners", "Non-standard route to Bid Desk confirmed", "Reference numbering KT-PRO confirmed"]
+    },
+    {
+      "id": "commercial-finance", "name": "Commercial Finance", "who": "Deal desk finance", "signoffRole": "commercial-finance",
+      "owns": "Approves high-value and low-margin deals. Accepts pricing, VAT, rounding and margin rules.",
+      "checklist": ["Rounding half up to the fil at each step verified", "VAT at 10% on recurring and one-time charges verified", "TCV threshold of BHD 150,000 confirmed", "Margin model and 35% floor confirmed", "Golden totals for the three scenarios reconciled"]
+    },
+    {
+      "id": "legal", "name": "Legal", "who": "Commercial legal counsel", "signoffRole": "legal",
+      "owns": "Owns the clause library and commitment-language rules. Accepts terms, SLA annexes and clause versioning.",
+      "checklist": ["Clause library v2.4 reviewed in English", "Arabic clauses reviewed", "Commitment-language list approved", "SLA annex mapping confirmed", "Data protection clause references Law No. 30 of 2018"]
+    },
+    {
+      "id": "product-management", "name": "Product Management", "who": "DIA, SD-WAN and voice product owners", "signoffRole": "sales-operations",
+      "owns": "Owns product descriptions, options, prerequisites and bundles. Accepts the product rules.",
+      "checklist": ["Product descriptions approved in English", "Arabic descriptions reviewed by a native speaker", "Prerequisite rules R01 to R11 confirmed", "SD-WAN and DIA bundle rule confirmed", "SIP channel tiers and number blocks confirmed"]
+    },
+    {
+      "id": "marketing-brand", "name": "Marketing and Brand", "who": "Brand and corporate communications", "signoffRole": "sales-operations",
+      "owns": "Owns the master template. Accepts the document design in English and Arabic.",
+      "checklist": ["Master template KT-TPL-STD 3.2 approved", "Brand tokens and logo slot confirmed", "Arabic layout and typography approved", "Footer, watermark and fingerprint placement approved"]
+    },
+    {
+      "id": "service-delivery", "name": "Service Delivery and Network Planning", "who": "Feasibility and provisioning", "signoffRole": "service-delivery",
+      "owns": "Confirms feasibility for off-net sites and lead times. Accepts feasibility rules and the implementation plan section.",
+      "checklist": ["On-net block list COV-2026.11 verified", "Off-net feasibility approval step tested", "Standard lead times confirmed", "Implementation plan section reviewed"]
+    },
+    {
+      "id": "it", "name": "IT", "who": "Enterprise applications and security", "signoffRole": "sales-operations",
+      "owns": "Owns CRM integration, sign-on, hosting and data residency. Accepts the integration and security approach.",
+      "checklist": ["CRM adapter and field mapping reviewed", "Single sign-on approach agreed", "Hosting and data residency under Law No. 30 of 2018 agreed", "No customer data stored in PDF binaries confirmed"]
+    }
+  ]
+}

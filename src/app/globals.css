@@ -73,3 +73,17 @@ body {
     background: white;
   }
 }
+
+/* Proposal document inside the app: map the document font names to the next/font families */
+main .ktdoc {
+  font-family: var(--font-plex-sans), sans-serif;
+}
+main .ktdoc[dir="rtl"] {
+  font-family: var(--font-plex-arabic), var(--font-plex-sans), sans-serif;
+}
+main .ktdoc .mono {
+  font-family: var(--font-plex-mono), monospace;
+}
+main .ktdoc .cover .wordmark {
+  font-family: var(--font-plex-sans), sans-serif;
+}

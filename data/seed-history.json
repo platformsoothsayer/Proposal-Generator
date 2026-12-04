@@ -1,0 +1,1283 @@
+{
+  "seed": 20261203,
+  "generator": "scripts/gen-seed-history.mjs",
+  "sample": true,
+  "proposals": [
+    {
+      "id": "H036",
+      "seq": 101,
+      "accountId": "ACC-1007",
+      "customer": "Tamarind Point Education W.L.L.",
+      "title": "Internet renewal",
+      "services": [
+        "DIA"
+      ],
+      "status": "Accepted",
+      "createdDaysAgo": 318,
+      "term": 36,
+      "discountBp": 1000,
+      "netMrcFils": 2950670,
+      "nrcFils": 250000,
+      "tcvExVatFils": 106474120,
+      "approvals": [
+        "head-enterprise-sales"
+      ],
+      "approvalHours": [
+        1.1
+      ],
+      "activeSeconds": 68,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.0",
+      "sentDaysAgo": 316,
+      "closedDaysAgo": 285,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 2,
+      "fingerprint": "f294c9555710f8457f3744b1129cda7d727c83a7ba050ff6c88b914634dfb780"
+    },
+    {
+      "id": "H037",
+      "seq": 102,
+      "accountId": "ACC-1004",
+      "customer": "Aldana Grove Engineering W.L.L.",
+      "title": "Branch network refresh",
+      "services": [
+        "SDW",
+        "DIA"
+      ],
+      "status": "Accepted",
+      "createdDaysAgo": 313,
+      "term": 36,
+      "discountBp": 500,
+      "netMrcFils": 2400655,
+      "nrcFils": 400000,
+      "tcvExVatFils": 86823580,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 73,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.0",
+      "sentDaysAgo": 312,
+      "closedDaysAgo": 293,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "8fed70123d887a14b95dae555df215a25f0f1eea74bdfb416fea2eca372ec7a5"
+    },
+    {
+      "id": "H001",
+      "seq": 103,
+      "accountId": "ACC-1004",
+      "customer": "Aldana Grove Engineering W.L.L.",
+      "title": "Internet renewal",
+      "services": [
+        "DIA"
+      ],
+      "status": "Accepted",
+      "createdDaysAgo": 311,
+      "term": 36,
+      "discountBp": 0,
+      "netMrcFils": 2200274,
+      "nrcFils": 40000,
+      "tcvExVatFils": 79249864,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 97,
+      "firstPreflightBlocked": [
+        "D4"
+      ],
+      "templateVersion": "KT-TPL-STD 3.0",
+      "sentDaysAgo": 308,
+      "closedDaysAgo": 275,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "4073dc583edc6c13a2ccdeae8879e6ba08d7d0524204a97502923a285ec9937a"
+    },
+    {
+      "id": "H030",
+      "seq": 104,
+      "accountId": "ACC-1005",
+      "customer": "Corvane Retail Holdings B.S.C. (c)",
+      "title": "Internet renewal",
+      "services": [
+        "DIA",
+        "SIP"
+      ],
+      "status": "Accepted",
+      "createdDaysAgo": 304,
+      "term": 12,
+      "discountBp": 0,
+      "netMrcFils": 850222,
+      "nrcFils": 0,
+      "tcvExVatFils": 10202664,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 63,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.0",
+      "sentDaysAgo": 304,
+      "closedDaysAgo": 278,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [
+        "D8"
+      ],
+      "versions": 1,
+      "fingerprint": "6533394d772fea2f4fd3202e1ef66565baddd9fe17ad81feb52c5edeb0dc5988"
+    },
+    {
+      "id": "H026",
+      "seq": 105,
+      "accountId": "ACC-1005",
+      "customer": "Corvane Retail Holdings B.S.C. (c)",
+      "title": "Warehouse internet",
+      "services": [
+        "DIA"
+      ],
+      "status": "Lost",
+      "createdDaysAgo": 267,
+      "term": 36,
+      "discountBp": 500,
+      "netMrcFils": 850409,
+      "nrcFils": 400000,
+      "tcvExVatFils": 31014724,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 152,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.0",
+      "sentDaysAgo": 264,
+      "closedDaysAgo": 254,
+      "lostReason": "Project cancelled",
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "46216f96bf34d6d8a52173b751cec92986f26c51dff9b59cc2d71bbe6f8754e6"
+    },
+    {
+      "id": "H028",
+      "seq": 106,
+      "accountId": "ACC-1007",
+      "customer": "Tamarind Point Education W.L.L.",
+      "title": "Store network SD-WAN",
+      "services": [
+        "SDW",
+        "DIA"
+      ],
+      "status": "Expired",
+      "createdDaysAgo": 254,
+      "term": 24,
+      "discountBp": 0,
+      "netMrcFils": 1450105,
+      "nrcFils": 0,
+      "tcvExVatFils": 34802520,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 52,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.0",
+      "sentDaysAgo": 251,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "f1c29baaae6308c617a7192f539bb05d4dfa2c1cbe4d8c8647a1df67a8a179e4"
+    },
+    {
+      "id": "H008",
+      "seq": 107,
+      "accountId": "ACC-1007",
+      "customer": "Tamarind Point Education W.L.L.",
+      "title": "Store network SD-WAN",
+      "services": [
+        "SDW",
+        "DIA"
+      ],
+      "status": "Accepted",
+      "createdDaysAgo": 250,
+      "term": 24,
+      "discountBp": 500,
+      "netMrcFils": 2900130,
+      "nrcFils": 400000,
+      "tcvExVatFils": 70003120,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 62,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.0",
+      "sentDaysAgo": 249,
+      "closedDaysAgo": 236,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "3e0aee8b67aec235db13bd154d1c77fc85b04ee1ec007ac32f40484273de4665"
+    },
+    {
+      "id": "H014",
+      "seq": 108,
+      "accountId": "ACC-1005",
+      "customer": "Corvane Retail Holdings B.S.C. (c)",
+      "title": "Branch internet",
+      "services": [
+        "DIA",
+        "SIP"
+      ],
+      "status": "Accepted",
+      "createdDaysAgo": 249,
+      "term": 36,
+      "discountBp": 1500,
+      "netMrcFils": 1900614,
+      "nrcFils": 40000,
+      "tcvExVatFils": 68462104,
+      "approvals": [
+        "cco",
+        "commercial-finance"
+      ],
+      "approvalHours": [
+        0.8,
+        3.9
+      ],
+      "activeSeconds": 70,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.0",
+      "sentDaysAgo": 249,
+      "closedDaysAgo": 231,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "c3ddf1d6d9678dc6b487c6cb6c9251f8e15196aded92b7df56423ac494f4bcba"
+    },
+    {
+      "id": "H024",
+      "seq": 109,
+      "accountId": "ACC-1007",
+      "customer": "Tamarind Point Education W.L.L.",
+      "title": "Site internet with backup",
+      "services": [
+        "DIA"
+      ],
+      "status": "Accepted",
+      "createdDaysAgo": 233,
+      "term": 36,
+      "discountBp": 1200,
+      "netMrcFils": 600522,
+      "nrcFils": 150000,
+      "tcvExVatFils": 21768792,
+      "approvals": [
+        "head-enterprise-sales"
+      ],
+      "approvalHours": [
+        0.7
+      ],
+      "activeSeconds": 73,
+      "firstPreflightBlocked": [
+        "D6"
+      ],
+      "templateVersion": "KT-TPL-STD 3.0",
+      "sentDaysAgo": 233,
+      "closedDaysAgo": 205,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "a3897ee03a9336471be998285e294da2ebc39d876d076965b7d09f52636d02a0"
+    },
+    {
+      "id": "H025",
+      "seq": 110,
+      "accountId": "ACC-1004",
+      "customer": "Aldana Grove Engineering W.L.L.",
+      "title": "Head office internet upgrade",
+      "services": [
+        "DIA"
+      ],
+      "status": "Accepted",
+      "createdDaysAgo": 233,
+      "term": 36,
+      "discountBp": 0,
+      "netMrcFils": 400542,
+      "nrcFils": 0,
+      "tcvExVatFils": 14419512,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 127,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.0",
+      "sentDaysAgo": 232,
+      "closedDaysAgo": 208,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "8d28dd2b1131eebed58eaab03a70509d9c81cd36686ba0edb12d951216a41623"
+    },
+    {
+      "id": "H038",
+      "seq": 111,
+      "accountId": "ACC-1005",
+      "customer": "Corvane Retail Holdings B.S.C. (c)",
+      "title": "Branch network refresh",
+      "services": [
+        "SDW",
+        "DIA"
+      ],
+      "status": "Lost",
+      "createdDaysAgo": 233,
+      "term": 36,
+      "discountBp": 700,
+      "netMrcFils": 1200979,
+      "nrcFils": 150000,
+      "tcvExVatFils": 43385244,
+      "approvals": [
+        "service-delivery",
+        "head-enterprise-sales"
+      ],
+      "approvalHours": [
+        1,
+        3.5
+      ],
+      "activeSeconds": 52,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.0",
+      "sentDaysAgo": 232,
+      "closedDaysAgo": 202,
+      "lostReason": "Budget not approved",
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "8b4b8bee08c2267f4be630adf09e9590d785bffd1f6d5b09e7de4608ec9095af"
+    },
+    {
+      "id": "H013",
+      "seq": 112,
+      "accountId": "ACC-1004",
+      "customer": "Aldana Grove Engineering W.L.L.",
+      "title": "Internet renewal",
+      "services": [
+        "DIA"
+      ],
+      "status": "Accepted",
+      "createdDaysAgo": 224,
+      "term": 24,
+      "discountBp": 500,
+      "netMrcFils": 1450485,
+      "nrcFils": 250000,
+      "tcvExVatFils": 35061640,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 93,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.0",
+      "sentDaysAgo": 222,
+      "closedDaysAgo": 207,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "2456af599abd7efbb0ef29738fed93ab8a0798f636b16320d212f80c7da402a7"
+    },
+    {
+      "id": "H007",
+      "seq": 113,
+      "accountId": "ACC-1006",
+      "customer": "Pearlwater Logistics W.L.L.",
+      "title": "Head office internet upgrade",
+      "services": [
+        "DIA",
+        "SIP"
+      ],
+      "status": "Accepted",
+      "createdDaysAgo": 218,
+      "term": 24,
+      "discountBp": 1200,
+      "netMrcFils": 2650129,
+      "nrcFils": 40000,
+      "tcvExVatFils": 63643096,
+      "approvals": [
+        "head-enterprise-sales"
+      ],
+      "approvalHours": [
+        5
+      ],
+      "activeSeconds": 100,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.0",
+      "sentDaysAgo": 217,
+      "closedDaysAgo": 201,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "5dbad7a05bd3be7bd80df6abc5e96229ed7c2d80bdce3f142ff4c971f5ad6570"
+    },
+    {
+      "id": "H003",
+      "seq": 114,
+      "accountId": "ACC-1006",
+      "customer": "Pearlwater Logistics W.L.L.",
+      "title": "Internet renewal",
+      "services": [
+        "DIA"
+      ],
+      "status": "Accepted",
+      "createdDaysAgo": 203,
+      "term": 24,
+      "discountBp": 500,
+      "netMrcFils": 2600552,
+      "nrcFils": 720000,
+      "tcvExVatFils": 63133248,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 114,
+      "firstPreflightBlocked": [
+        "D4"
+      ],
+      "templateVersion": "KT-TPL-STD 3.1",
+      "sentDaysAgo": 202,
+      "closedDaysAgo": 174,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "0b6abc83c4ec34c50c81bf855f17144aa871cb0f9e6e25cf256e2df4f8a257aa"
+    },
+    {
+      "id": "H031",
+      "seq": 115,
+      "accountId": "ACC-1006",
+      "customer": "Pearlwater Logistics W.L.L.",
+      "title": "Internet renewal",
+      "services": [
+        "DIA",
+        "SIP"
+      ],
+      "status": "Accepted",
+      "createdDaysAgo": 199,
+      "term": 36,
+      "discountBp": 1200,
+      "netMrcFils": 2350173,
+      "nrcFils": 250000,
+      "tcvExVatFils": 84856228,
+      "approvals": [
+        "head-enterprise-sales"
+      ],
+      "approvalHours": [
+        3.5
+      ],
+      "activeSeconds": 69,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.1",
+      "sentDaysAgo": 199,
+      "closedDaysAgo": 174,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "d328ee1e0806d5605f7cf0b7b493f19ac9ef2af5b16d0cd19ce755c5dec88bd1"
+    },
+    {
+      "id": "H019",
+      "seq": 116,
+      "accountId": "ACC-1006",
+      "customer": "Pearlwater Logistics W.L.L.",
+      "title": "Head office internet upgrade",
+      "services": [
+        "DIA"
+      ],
+      "status": "Accepted",
+      "createdDaysAgo": 186,
+      "term": 36,
+      "discountBp": 300,
+      "netMrcFils": 450828,
+      "nrcFils": 40000,
+      "tcvExVatFils": 16269808,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 102,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.1",
+      "sentDaysAgo": 186,
+      "closedDaysAgo": 180,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "446bd2f5928e54faddd300d083fe49f9d864b75c7da34a5e773b81750335c8db"
+    },
+    {
+      "id": "H009",
+      "seq": 117,
+      "accountId": "ACC-1004",
+      "customer": "Aldana Grove Engineering W.L.L.",
+      "title": "Head office internet upgrade",
+      "services": [
+        "DIA"
+      ],
+      "status": "Lost",
+      "createdDaysAgo": 158,
+      "term": 24,
+      "discountBp": 500,
+      "netMrcFils": 2900587,
+      "nrcFils": 40000,
+      "tcvExVatFils": 69654088,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 61,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.1",
+      "sentDaysAgo": 155,
+      "closedDaysAgo": 135,
+      "lostReason": "No decision",
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "84b536af12a4786b2446c8d1f5aea96f44fdc3c60decff12a5ac124bf99d559a"
+    },
+    {
+      "id": "H002",
+      "seq": 118,
+      "accountId": "ACC-1005",
+      "customer": "Corvane Retail Holdings B.S.C. (c)",
+      "title": "Campus SD-WAN",
+      "services": [
+        "SDW",
+        "DIA"
+      ],
+      "status": "Accepted",
+      "createdDaysAgo": 146,
+      "term": 36,
+      "discountBp": 200,
+      "netMrcFils": 2100957,
+      "nrcFils": 250000,
+      "tcvExVatFils": 75884452,
+      "approvals": [
+        "service-delivery"
+      ],
+      "approvalHours": [
+        5.4
+      ],
+      "activeSeconds": 145,
+      "firstPreflightBlocked": [
+        "D1",
+        "D8"
+      ],
+      "templateVersion": "KT-TPL-STD 3.1",
+      "sentDaysAgo": 143,
+      "closedDaysAgo": 134,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 2,
+      "fingerprint": "e72b5d705f1b07e117929b00e5d721402b4e20a67e9c5cdc9efae5c004eed9b5"
+    },
+    {
+      "id": "H005",
+      "seq": 119,
+      "accountId": "ACC-1004",
+      "customer": "Aldana Grove Engineering W.L.L.",
+      "title": "Branch internet",
+      "services": [
+        "DIA",
+        "SIP"
+      ],
+      "status": "Expired",
+      "createdDaysAgo": 145,
+      "term": 36,
+      "discountBp": 1200,
+      "netMrcFils": 500372,
+      "nrcFils": 0,
+      "tcvExVatFils": 18013392,
+      "approvals": [
+        "head-enterprise-sales"
+      ],
+      "approvalHours": [
+        3.2
+      ],
+      "activeSeconds": 59,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.1",
+      "sentDaysAgo": 144,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 2,
+      "fingerprint": "f841cfb35bf764101fbdf83ca1cd5e7d3b06439087afc3018a03d9fe9cbfcbc8"
+    },
+    {
+      "id": "H032",
+      "seq": 120,
+      "accountId": "ACC-1007",
+      "customer": "Tamarind Point Education W.L.L.",
+      "title": "Warehouse internet",
+      "services": [
+        "DIA"
+      ],
+      "status": "Lost",
+      "createdDaysAgo": 117,
+      "term": 36,
+      "discountBp": 0,
+      "netMrcFils": 2050982,
+      "nrcFils": 400000,
+      "tcvExVatFils": 74235352,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 63,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.1",
+      "sentDaysAgo": 117,
+      "closedDaysAgo": 84,
+      "lostReason": "Chose another operator",
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "4468ae1cc4692bf18fdc9967b1ea668477e46fad9edf53c1e29759f87e7e8e49"
+    },
+    {
+      "id": "H015",
+      "seq": 121,
+      "accountId": "ACC-1006",
+      "customer": "Pearlwater Logistics W.L.L.",
+      "title": "Head office internet upgrade",
+      "services": [
+        "DIA"
+      ],
+      "status": "Lost",
+      "createdDaysAgo": 111,
+      "term": 36,
+      "discountBp": 1000,
+      "netMrcFils": 2050968,
+      "nrcFils": 250000,
+      "tcvExVatFils": 74084848,
+      "approvals": [
+        "head-enterprise-sales"
+      ],
+      "approvalHours": [
+        2.5
+      ],
+      "activeSeconds": 136,
+      "firstPreflightBlocked": [
+        "D5",
+        "D4"
+      ],
+      "templateVersion": "KT-TPL-STD 3.1",
+      "sentDaysAgo": 110,
+      "closedDaysAgo": 79,
+      "lostReason": "No decision",
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "3e304a4d006cb6bf85c8604490723f3300ad39354847b045cf57bfa02dae71b6"
+    },
+    {
+      "id": "H020",
+      "seq": 122,
+      "accountId": "ACC-1007",
+      "customer": "Tamarind Point Education W.L.L.",
+      "title": "Head office internet upgrade",
+      "services": [
+        "DIA"
+      ],
+      "status": "Accepted",
+      "createdDaysAgo": 103,
+      "term": 36,
+      "discountBp": 300,
+      "netMrcFils": 1850301,
+      "nrcFils": 720000,
+      "tcvExVatFils": 67330836,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 65,
+      "firstPreflightBlocked": [
+        "D1"
+      ],
+      "templateVersion": "KT-TPL-STD 3.1",
+      "sentDaysAgo": 102,
+      "closedDaysAgo": 90,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "3ce3dce3a5f590a5fcce810ce1c2057fd8e56ef337ecf5df127cb40dae90281b"
+    },
+    {
+      "id": "H021",
+      "seq": 123,
+      "accountId": "ACC-1004",
+      "customer": "Aldana Grove Engineering W.L.L.",
+      "title": "Internet renewal",
+      "services": [
+        "DIA"
+      ],
+      "status": "Lost",
+      "createdDaysAgo": 100,
+      "term": 24,
+      "discountBp": 1000,
+      "netMrcFils": 1500121,
+      "nrcFils": 150000,
+      "tcvExVatFils": 36152904,
+      "approvals": [
+        "head-enterprise-sales"
+      ],
+      "approvalHours": [
+        4.5
+      ],
+      "activeSeconds": 84,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.1",
+      "sentDaysAgo": 100,
+      "closedDaysAgo": 78,
+      "lostReason": "No decision",
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "5730f1874c057995b77fd5139c212d05c5f931c7ce2a6aacd02c162a5032ddc3"
+    },
+    {
+      "id": "H022",
+      "seq": 124,
+      "accountId": "ACC-1005",
+      "customer": "Corvane Retail Holdings B.S.C. (c)",
+      "title": "Contact center voice trunk",
+      "services": [
+        "SIP"
+      ],
+      "status": "Expired",
+      "createdDaysAgo": 43,
+      "term": 36,
+      "discountBp": 800,
+      "netMrcFils": 2150656,
+      "nrcFils": 250000,
+      "tcvExVatFils": 77673616,
+      "approvals": [
+        "head-enterprise-sales"
+      ],
+      "approvalHours": [
+        1.6
+      ],
+      "activeSeconds": 103,
+      "firstPreflightBlocked": [
+        "D8"
+      ],
+      "templateVersion": "KT-TPL-STD 3.2",
+      "sentDaysAgo": 41,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "14c37a1d2a57479ca3479302b02e2b053e22d227d508ec1f77f4075173f3bd58"
+    },
+    {
+      "id": "H027",
+      "seq": 125,
+      "accountId": "ACC-1006",
+      "customer": "Pearlwater Logistics W.L.L.",
+      "title": "Internet renewal",
+      "services": [
+        "DIA",
+        "SIP"
+      ],
+      "status": "Sent",
+      "createdDaysAgo": 25,
+      "term": 36,
+      "discountBp": 1500,
+      "netMrcFils": 1150261,
+      "nrcFils": 250000,
+      "tcvExVatFils": 41659396,
+      "approvals": [
+        "cco",
+        "commercial-finance"
+      ],
+      "approvalHours": [
+        5.6,
+        1.9
+      ],
+      "activeSeconds": 104,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.2",
+      "sentDaysAgo": 25,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 2,
+      "fingerprint": "d3c2573d534bacb7ae55624bd76c84dea2a7a51ddb0f969437626bda6cb818c2"
+    },
+    {
+      "id": "H006",
+      "seq": 126,
+      "accountId": "ACC-1005",
+      "customer": "Corvane Retail Holdings B.S.C. (c)",
+      "title": "Store network SD-WAN",
+      "services": [
+        "SDW",
+        "DIA"
+      ],
+      "status": "AwaitingApproval",
+      "createdDaysAgo": 23,
+      "term": 36,
+      "discountBp": 0,
+      "netMrcFils": 2100216,
+      "nrcFils": 40000,
+      "tcvExVatFils": 75647776,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": null,
+      "firstPreflightBlocked": [],
+      "templateVersion": null,
+      "sentDaysAgo": null,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": null
+    },
+    {
+      "id": "H011",
+      "seq": 127,
+      "accountId": "ACC-1006",
+      "customer": "Pearlwater Logistics W.L.L.",
+      "title": "Internet renewal",
+      "services": [
+        "DIA"
+      ],
+      "status": "Generated",
+      "createdDaysAgo": 22,
+      "term": 36,
+      "discountBp": 1200,
+      "netMrcFils": 2350316,
+      "nrcFils": 400000,
+      "tcvExVatFils": 85011376,
+      "approvals": [
+        "head-enterprise-sales"
+      ],
+      "approvalHours": [
+        1.8
+      ],
+      "activeSeconds": 91,
+      "firstPreflightBlocked": [
+        "D4"
+      ],
+      "templateVersion": "KT-TPL-STD 3.2",
+      "sentDaysAgo": null,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "101f14dc5aaa0bb54c439ef54e7534fe62366b0cf2a91e0cefeabdd3e3e4f2db"
+    },
+    {
+      "id": "H010",
+      "seq": 128,
+      "accountId": "ACC-1005",
+      "customer": "Corvane Retail Holdings B.S.C. (c)",
+      "title": "Contact center voice trunk",
+      "services": [
+        "SIP"
+      ],
+      "status": "Sent",
+      "createdDaysAgo": 21,
+      "term": 12,
+      "discountBp": 1200,
+      "netMrcFils": 1550141,
+      "nrcFils": 0,
+      "tcvExVatFils": 18601692,
+      "approvals": [
+        "head-enterprise-sales"
+      ],
+      "approvalHours": [
+        2.6
+      ],
+      "activeSeconds": 100,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.2",
+      "sentDaysAgo": 21,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "de547d6a2da9b718b7e4ea7894912b506bdec90405c2e7df9bef0ebb73b15ed7"
+    },
+    {
+      "id": "H040",
+      "seq": 129,
+      "accountId": "ACC-1007",
+      "customer": "Tamarind Point Education W.L.L.",
+      "title": "Head office internet upgrade",
+      "services": [
+        "DIA",
+        "SIP"
+      ],
+      "status": "Generated",
+      "createdDaysAgo": 18,
+      "term": 36,
+      "discountBp": 500,
+      "netMrcFils": 2050434,
+      "nrcFils": 720000,
+      "tcvExVatFils": 74535624,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 72,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.2",
+      "sentDaysAgo": null,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "06346c2f7058d061648c7e1051798c732b5c55e590137b624c12aec0b9ac27a4"
+    },
+    {
+      "id": "H017",
+      "seq": 130,
+      "accountId": "ACC-1004",
+      "customer": "Aldana Grove Engineering W.L.L.",
+      "title": "Branch network refresh",
+      "services": [
+        "SDW",
+        "DIA"
+      ],
+      "status": "Generated",
+      "createdDaysAgo": 16,
+      "term": 36,
+      "discountBp": 0,
+      "netMrcFils": 800139,
+      "nrcFils": 40000,
+      "tcvExVatFils": 28845004,
+      "approvals": [
+        "service-delivery"
+      ],
+      "approvalHours": [
+        4.2
+      ],
+      "activeSeconds": 129,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.2",
+      "sentDaysAgo": null,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 2,
+      "fingerprint": "3c0cf52a7de7f4105a0f984b15218178f29bf515ccedf0512268ab9e15383ca7"
+    },
+    {
+      "id": "H023",
+      "seq": 131,
+      "accountId": "ACC-1006",
+      "customer": "Pearlwater Logistics W.L.L.",
+      "title": "Branch network refresh",
+      "services": [
+        "SDW",
+        "DIA"
+      ],
+      "status": "AwaitingApproval",
+      "createdDaysAgo": 16,
+      "term": 36,
+      "discountBp": 0,
+      "netMrcFils": 800328,
+      "nrcFils": 40000,
+      "tcvExVatFils": 28851808,
+      "approvals": [
+        "service-delivery"
+      ],
+      "approvalHours": [
+        2.2
+      ],
+      "activeSeconds": null,
+      "firstPreflightBlocked": [],
+      "templateVersion": null,
+      "sentDaysAgo": null,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 2,
+      "fingerprint": null
+    },
+    {
+      "id": "H029",
+      "seq": 132,
+      "accountId": "ACC-1004",
+      "customer": "Aldana Grove Engineering W.L.L.",
+      "title": "Head office internet upgrade",
+      "services": [
+        "DIA"
+      ],
+      "status": "AwaitingApproval",
+      "createdDaysAgo": 15,
+      "term": 36,
+      "discountBp": 200,
+      "netMrcFils": 1600757,
+      "nrcFils": 400000,
+      "tcvExVatFils": 58027252,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": null,
+      "firstPreflightBlocked": [],
+      "templateVersion": null,
+      "sentDaysAgo": null,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": null
+    },
+    {
+      "id": "H012",
+      "seq": 133,
+      "accountId": "ACC-1007",
+      "customer": "Tamarind Point Education W.L.L.",
+      "title": "Store network SD-WAN",
+      "services": [
+        "SDW",
+        "DIA"
+      ],
+      "status": "Draft",
+      "createdDaysAgo": 13,
+      "term": 36,
+      "discountBp": 500,
+      "netMrcFils": 250888,
+      "nrcFils": 150000,
+      "tcvExVatFils": 9181968,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": null,
+      "firstPreflightBlocked": [],
+      "templateVersion": null,
+      "sentDaysAgo": null,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": null
+    },
+    {
+      "id": "H035",
+      "seq": 134,
+      "accountId": "ACC-1006",
+      "customer": "Pearlwater Logistics W.L.L.",
+      "title": "Branch network refresh",
+      "services": [
+        "SDW",
+        "DIA"
+      ],
+      "status": "Draft",
+      "createdDaysAgo": 13,
+      "term": 12,
+      "discountBp": 0,
+      "netMrcFils": 1650233,
+      "nrcFils": 0,
+      "tcvExVatFils": 19802796,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": null,
+      "firstPreflightBlocked": [],
+      "templateVersion": null,
+      "sentDaysAgo": null,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": null
+    },
+    {
+      "id": "H034",
+      "seq": 135,
+      "accountId": "ACC-1005",
+      "customer": "Corvane Retail Holdings B.S.C. (c)",
+      "title": "Site internet with backup",
+      "services": [
+        "DIA"
+      ],
+      "status": "Generated",
+      "createdDaysAgo": 8,
+      "term": 24,
+      "discountBp": 500,
+      "netMrcFils": 1900761,
+      "nrcFils": 0,
+      "tcvExVatFils": 45618264,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 67,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.2",
+      "sentDaysAgo": null,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "0a6eb444868447d51ec44d004152e5c621737a6bd4813c6fd75fd6391860bca2"
+    },
+    {
+      "id": "H039",
+      "seq": 136,
+      "accountId": "ACC-1006",
+      "customer": "Pearlwater Logistics W.L.L.",
+      "title": "Site internet with backup",
+      "services": [
+        "DIA"
+      ],
+      "status": "Sent",
+      "createdDaysAgo": 8,
+      "term": 36,
+      "discountBp": 0,
+      "netMrcFils": 500939,
+      "nrcFils": 0,
+      "tcvExVatFils": 18033804,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 83,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.2",
+      "sentDaysAgo": 5,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "fd07488c732c5717a677124662139bfa312adb610a4ef37ad42ec07a80d4c72a"
+    },
+    {
+      "id": "H033",
+      "seq": 137,
+      "accountId": "ACC-1004",
+      "customer": "Aldana Grove Engineering W.L.L.",
+      "title": "Site internet with backup",
+      "services": [
+        "DIA"
+      ],
+      "status": "Sent",
+      "createdDaysAgo": 6,
+      "term": 12,
+      "discountBp": 300,
+      "netMrcFils": 2600812,
+      "nrcFils": 250000,
+      "tcvExVatFils": 31459744,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": 65,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.2",
+      "sentDaysAgo": 4,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": true,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": "75bf938850c8487e63e8d01f258e628a4432c0ae0f5754091971db6222319c0e"
+    },
+    {
+      "id": "H018",
+      "seq": 138,
+      "accountId": "ACC-1005",
+      "customer": "Corvane Retail Holdings B.S.C. (c)",
+      "title": "Internet renewal",
+      "services": [
+        "DIA",
+        "SIP"
+      ],
+      "status": "Draft",
+      "createdDaysAgo": 5,
+      "term": 36,
+      "discountBp": 500,
+      "netMrcFils": 2450698,
+      "nrcFils": 720000,
+      "tcvExVatFils": 88945128,
+      "approvals": [],
+      "approvalHours": [],
+      "activeSeconds": null,
+      "firstPreflightBlocked": [],
+      "templateVersion": null,
+      "sentDaysAgo": null,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 1,
+      "fingerprint": null
+    },
+    {
+      "id": "H004",
+      "seq": 139,
+      "accountId": "ACC-1007",
+      "customer": "Tamarind Point Education W.L.L.",
+      "title": "Branch internet",
+      "services": [
+        "DIA"
+      ],
+      "status": "Sent",
+      "createdDaysAgo": 2,
+      "term": 24,
+      "discountBp": 1200,
+      "netMrcFils": 2550376,
+      "nrcFils": 40000,
+      "tcvExVatFils": 61249024,
+      "approvals": [
+        "head-enterprise-sales"
+      ],
+      "approvalHours": [
+        1.6
+      ],
+      "activeSeconds": 64,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.2",
+      "sentDaysAgo": 1,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 2,
+      "fingerprint": "887e337cc9b61ec4be4963d0d0950394ff8ba5090b71d5581b3d7519969f10ad"
+    },
+    {
+      "id": "H016",
+      "seq": 140,
+      "accountId": "ACC-1007",
+      "customer": "Tamarind Point Education W.L.L.",
+      "title": "SIP voice for head office",
+      "services": [
+        "SIP"
+      ],
+      "status": "Sent",
+      "createdDaysAgo": 2,
+      "term": 36,
+      "discountBp": 800,
+      "netMrcFils": 2350546,
+      "nrcFils": 40000,
+      "tcvExVatFils": 84659656,
+      "approvals": [
+        "head-enterprise-sales"
+      ],
+      "approvalHours": [
+        5.9
+      ],
+      "activeSeconds": 84,
+      "firstPreflightBlocked": [],
+      "templateVersion": "KT-TPL-STD 3.2",
+      "sentDaysAgo": 1,
+      "closedDaysAgo": null,
+      "lostReason": null,
+      "qaSampled": false,
+      "qaDefects": [],
+      "versions": 2,
+      "fingerprint": "c36aace1ca8719b4f708c837504ec2415135c92b89f34b36669aed1e3a5cb363"
+    }
+  ]
+}

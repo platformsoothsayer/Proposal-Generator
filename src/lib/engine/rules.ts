@@ -81,7 +81,7 @@ export const EVALUATORS: Record<string, Evaluator> = {
     const hubEdge = String(rule.params.hubEdge ?? "L");
     if (sites.length >= minSites && hubs.length === 1 && hubs[0].sdwan!.edge === hubEdge) return ok;
     const detail = `${sites.length} SD-WAN site${sites.length === 1 ? "" : "s"}, ${hubs.length} hub${hubs.length === 1 ? "" : "s"}${hubs.length === 1 && hubs[0].sdwan!.edge !== hubEdge ? " without a Large edge" : ""}.`;
-    return { applicable: true, findings: [{ message: `${rule.message} Currently ${detail}`, siteId: hubs[0]?.id ?? sites[0].id, field: rule.field }] };
+    return { applicable: true, findings: [{ message: `${rule.message} Currently ${detail}`, siteId: null, field: rule.field }] };
   },
   edgeCapacity: (rule, f) => {
     const sites = f.input.sites.filter((s) => s.sdwan);

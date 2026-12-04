@@ -156,6 +156,7 @@ export interface Opportunity {
   id: string;
   accountId: string;
   name: string;
+  nameAr: string;
   stage: string;
   type: OpportunityType;
   expectedCloseInDays: number;
@@ -307,7 +308,7 @@ export const snapshotSchema = z.object({
   version: z.string(),
   issueDate: z.string(),
   validUntil: z.string(),
-  opportunity: z.object({ id: z.string(), name: z.string(), type: z.enum(["new", "expansion", "renewal"]) }),
+  opportunity: z.object({ id: z.string(), name: z.string(), nameAr: z.string(), type: z.enum(["new", "expansion", "renewal"]) }),
   customer: z.object({
     id: z.string(),
     legalName: z.string(),
@@ -319,6 +320,7 @@ export const snapshotSchema = z.object({
     billingEntity: z.string(),
     segment: z.string(),
     vertical: z.string(),
+    customerSinceYear: z.number().nullable(),
   }),
   contacts: z.object({
     decisionMaker: z.object({ name: z.string(), nameAr: z.string(), title: z.string(), titleAr: z.string(), email: z.string(), phone: z.string() }),

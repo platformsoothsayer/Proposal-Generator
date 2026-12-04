@@ -3,7 +3,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   serverExternalPackages: ["@sparticuz/chromium", "puppeteer-core"],
   outputFileTracingIncludes: {
-    "/api/pdf": ["./src/pdf/fonts/**/*", "./src/pdf/print.css"],
+    "/api/pdf": ["./src/pdf/fonts/**/*", "./src/pdf/print.css", "./src/brand/tokens.css"],
   },
   turbopack: {
     rules: {

@@ -1,3 +1,7 @@
+import { buildSnapshot } from "./engine/snapshot";
+import { contactsOf, opportunity as getOpportunity } from "./crm/data";
+import { nextVersion } from "./engine/versioning";
+import type { Snapshot } from "./engine/types";
 import { DEFAULT_MATRIX, REFERENCE, currentVersions } from "./data";
 import { account as getAccount, crmFieldsFingerprint, installedBaseOf } from "./crm/data";
 import { addDays, todayIso } from "./dates";
@@ -5,6 +9,7 @@ import { evaluate, type Evaluation } from "./engine/evaluate";
 import type { ApprovalMatrix } from "./engine/reference";
 import type { ApprovalRecord, ProposalInput } from "./engine/types";
 import type { Proposal } from "./model";
+import { RENDERED_SECTIONS } from "../pdf/sections";
 
 export interface EvalOptions {
   today?: string;
@@ -30,7 +35,7 @@ export function evaluateInput(input: ProposalInput, opts: EvalOptions = {}): Eva
     approvals: opts.approvals ?? null,
     validUntil: opts.validUntil ?? addDays(today, 30),
     usedVersions: currentVersions(),
-    renderedSections: [...REFERENCE.templates.sections],
+    renderedSections: [...RENDERED_SECTIONS],
     brandTokensLoaded: true,
   });
 }
@@ -52,5 +57,27 @@ export function evaluateProposal(p: Proposal, today?: string): Evaluation {
     validUntil: sealed ? latest.snapshot.validUntil : undefined,
     matrix: p.matrix,
     crmFingerprint: p.crm.fingerprint,
+  });
+}
+
+
+/** The snapshot of the current state: the sealed version, or a draft preview built exactly as sealing would. */
+export function currentSnapshot(p: Proposal, ev: Evaluation, today: string = todayIso()): Snapshot {
+  const latest = p.versions[p.versions.length - 1];
+  if (p.status !== "Draft" && latest) return latest.snapshot;
+  const acc = getAccount(p.accountId)!;
+  return buildSnapshot({
+    ref: p.ref,
+    version: nextVersion(p.versions.map((v) => ({ version: v.version, sent: v.sent }))),
+    issueDate: today,
+    validUntil: addDays(today, 30),
+    input: p.draft,
+    priced: ev.priced,
+    account: acc,
+    contacts: contactsOf(acc.id),
+    opportunity: getOpportunity(p.opportunityId)!,
+    installed: installedBaseOf(acc.id, today),
+    byoNoSla: ev.rules.some((r) => r.ruleId === "R07" && r.status === "warn"),
+    versions: currentVersions(),
   });
 }

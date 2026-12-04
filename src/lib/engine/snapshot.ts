@@ -34,7 +34,7 @@ export function buildSnapshot(p: SnapshotParts): Snapshot {
     version: p.version,
     issueDate: p.issueDate,
     validUntil: p.validUntil,
-    opportunity: { id: p.opportunity.id, name: p.opportunity.name, type: p.opportunity.type },
+    opportunity: { id: p.opportunity.id, name: p.opportunity.name, nameAr: p.opportunity.nameAr, type: p.opportunity.type },
     customer: {
       id: a.id,
       legalName: a.legalName,
@@ -46,6 +46,7 @@ export function buildSnapshot(p: SnapshotParts): Snapshot {
       billingEntity: a.billingEntity,
       segment: a.segment,
       vertical: a.vertical,
+      customerSinceYear: a.customerSinceYear,
     },
     contacts: { decisionMaker: pickContact(p.contacts, p.input.decisionMakerId), billing: pickContact(p.contacts, p.input.billingContactId) },
     term: p.input.term,

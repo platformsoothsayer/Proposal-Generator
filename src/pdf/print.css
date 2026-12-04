@@ -1,0 +1,395 @@
+/*
+ * Proposal document stylesheet, template KT-TPL-STD 3.2.
+ * Plain CSS (no utility classes), scoped to .ktdoc so the in-app preview and the
+ * PDF use exactly the same rules. Colors come from the brand tokens.
+ */
+@page {
+  size: A4;
+  margin: 20mm 20mm 22mm 20mm;
+}
+
+.ktdoc {
+  --doc-ink: var(--kt-ink, #14181d);
+  --doc-ink-2: var(--kt-ink-2, #3b4450);
+  --doc-ink-3: var(--kt-ink-3, #5b6573);
+  --doc-primary: var(--kt-primary, #0d3b66);
+  --doc-accent: var(--kt-accent, #0e7c86);
+  --doc-rule: var(--kt-doc-rule, #c9d1d9);
+  --doc-band: var(--kt-doc-band, #f1f4f7);
+  color: var(--doc-ink);
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 11pt;
+  line-height: 1.5;
+  background: #fff;
+}
+.ktdoc[dir="rtl"] {
+  font-family: "IBM Plex Sans Arabic", "IBM Plex Sans", sans-serif;
+  line-height: 1.7;
+}
+.ktdoc * {
+  box-sizing: border-box;
+}
+.ktdoc .mono {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.92em;
+}
+.ktdoc .num {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Pages and sections */
+.ktdoc .section {
+  break-before: page;
+}
+.ktdoc .section.flow {
+  break-before: auto;
+  margin-top: 10mm;
+}
+.ktdoc h1,
+.ktdoc h2,
+.ktdoc h3 {
+  color: var(--doc-primary);
+  margin: 0;
+  break-after: avoid;
+}
+.ktdoc h2 {
+  font-size: 16pt;
+  font-weight: 600;
+  padding-bottom: 3mm;
+  margin-bottom: 5mm;
+  border-bottom: 1.5pt solid var(--doc-primary);
+}
+.ktdoc h2 .secno {
+  color: var(--doc-accent);
+  margin-inline-end: 3mm;
+}
+.ktdoc h3 {
+  font-size: 12pt;
+  font-weight: 600;
+  margin: 6mm 0 2.5mm;
+}
+.ktdoc p {
+  margin: 0 0 3mm;
+}
+.ktdoc .muted {
+  color: var(--doc-ink-3);
+}
+.ktdoc .small {
+  font-size: 9.5pt;
+}
+
+/* Cover */
+.ktdoc .cover {
+  min-height: 247mm;
+  display: flex;
+  flex-direction: column;
+}
+.ktdoc .cover .wordmark {
+  font-size: 30pt;
+  font-weight: 700;
+  color: var(--doc-primary);
+  letter-spacing: -0.02em;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+.ktdoc .cover .band {
+  margin-top: 40mm;
+  border-inline-start: 4pt solid var(--doc-accent);
+  padding-inline-start: 6mm;
+}
+.ktdoc .cover .kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 10pt;
+  color: var(--doc-accent);
+  font-weight: 600;
+}
+.ktdoc[dir="rtl"] .cover .kicker {
+  text-transform: none;
+  letter-spacing: 0;
+}
+.ktdoc .cover h1 {
+  font-size: 24pt;
+  line-height: 1.25;
+  margin: 3mm 0 6mm;
+  font-weight: 600;
+}
+.ktdoc .cover .for {
+  font-size: 10pt;
+  color: var(--doc-ink-3);
+}
+.ktdoc .cover .customer {
+  font-size: 16pt;
+  font-weight: 600;
+}
+.ktdoc .cover .meta {
+  margin-top: 16mm;
+  width: 120mm;
+}
+.ktdoc .cover .company {
+  margin-top: auto;
+  padding-top: 6mm;
+  border-top: 0.75pt solid var(--doc-rule);
+  font-size: 9.5pt;
+  color: var(--doc-ink-2);
+}
+
+/* Tables */
+.ktdoc table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 10pt;
+  margin: 2mm 0 5mm;
+}
+.ktdoc thead {
+  display: table-header-group;
+}
+.ktdoc tr {
+  break-inside: avoid;
+}
+.ktdoc th {
+  text-align: start;
+  font-weight: 600;
+  color: var(--doc-ink-2);
+  background: var(--doc-band);
+  border-bottom: 1pt solid var(--doc-ink-3);
+  padding: 1.6mm 2mm;
+  vertical-align: bottom;
+}
+.ktdoc td {
+  padding: 1.6mm 2mm;
+  border-bottom: 0.5pt solid var(--doc-rule);
+  vertical-align: top;
+}
+.ktdoc td.r,
+.ktdoc th.r {
+  text-align: end;
+}
+.ktdoc tr.sub td {
+  font-weight: 600;
+  border-top: 1pt solid var(--doc-ink-3);
+}
+.ktdoc tr.total td {
+  font-weight: 700;
+  background: var(--doc-band);
+  border-bottom: 1.2pt solid var(--doc-primary);
+}
+.ktdoc tr.neg td {
+  color: var(--doc-ink-2);
+}
+.ktdoc .strike {
+  text-decoration: line-through;
+  color: var(--doc-ink-3);
+}
+.ktdoc table.kv td:first-child {
+  color: var(--doc-ink-3);
+  width: 45%;
+}
+.ktdoc table.kv td {
+  border-bottom: 0.5pt solid var(--doc-rule);
+}
+.ktdoc .tag {
+  display: inline-block;
+  font-size: 8.5pt;
+  border: 0.6pt solid var(--doc-ink-3);
+  border-radius: 2pt;
+  padding: 0 1.2mm;
+  margin-inline-start: 1.5mm;
+  color: var(--doc-ink-2);
+  white-space: nowrap;
+}
+
+/* Boxes */
+.ktdoc .box {
+  border: 0.75pt solid var(--doc-rule);
+  background: var(--doc-band);
+  padding: 4mm 5mm;
+  margin: 4mm 0;
+  break-inside: avoid;
+}
+.ktdoc .note {
+  border-inline-start: 3pt solid var(--doc-accent);
+  background: #fff;
+}
+.ktdoc .figures {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 4mm;
+  margin: 5mm 0;
+  break-inside: avoid;
+}
+.ktdoc .figure {
+  border-top: 2pt solid var(--doc-primary);
+  padding-top: 2mm;
+}
+.ktdoc .figure .k {
+  font-size: 9pt;
+  color: var(--doc-ink-3);
+}
+.ktdoc .figure .v {
+  font-size: 13pt;
+  font-weight: 600;
+}
+.ktdoc ul.req {
+  margin: 0 0 4mm;
+  padding-inline-start: 6mm;
+}
+.ktdoc ul.req li {
+  margin-bottom: 1.5mm;
+}
+.ktdoc .service {
+  margin-bottom: 5mm;
+}
+.ktdoc .service p.small {
+  break-inside: avoid;
+}
+.ktdoc td .mono {
+  white-space: nowrap;
+}
+.ktdoc .diagram {
+  break-inside: avoid;
+  margin: 3mm 0 6mm;
+  border: 0.75pt solid var(--doc-rule);
+  padding: 3mm;
+}
+.ktdoc .diagram svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ktdoc .diagram .caption {
+  font-size: 9pt;
+  color: var(--doc-ink-3);
+  margin-top: 1.5mm;
+}
+.ktdoc .clause {
+  break-inside: avoid;
+  margin-bottom: 3.5mm;
+}
+.ktdoc .clause h4 {
+  margin: 0 0 1mm;
+  font-size: 11pt;
+  color: var(--doc-ink);
+}
+.ktdoc .clause .cid {
+  color: var(--doc-ink-3);
+  font-weight: 400;
+  margin-inline-end: 2mm;
+}
+
+/* Acceptance */
+.ktdoc .signatures {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8mm;
+  margin-top: 6mm;
+  break-inside: avoid;
+}
+.ktdoc .sigblock {
+  border: 0.75pt solid var(--doc-ink-3);
+  padding: 4mm;
+  break-inside: avoid;
+}
+.ktdoc .sigblock h4 {
+  margin: 0 0 4mm;
+  font-size: 11pt;
+  color: var(--doc-primary);
+}
+.ktdoc .sigline {
+  display: flex;
+  gap: 2mm;
+  align-items: flex-end;
+  margin-bottom: 5mm;
+  font-size: 10pt;
+}
+.ktdoc .sigline span:first-child {
+  width: 22mm;
+  color: var(--doc-ink-3);
+}
+.ktdoc .sigline span:last-child {
+  flex: 1;
+  border-bottom: 0.75pt solid var(--doc-ink-3);
+  height: 6mm;
+}
+.ktdoc .stamp {
+  height: 24mm;
+  border: 0.75pt dashed var(--doc-ink-3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--doc-ink-3);
+  font-size: 9pt;
+}
+.ktdoc .control {
+  margin-top: 10mm;
+  padding-top: 3mm;
+  border-top: 0.75pt solid var(--doc-rule);
+  font-size: 8.5pt;
+  color: var(--doc-ink-2);
+  break-inside: avoid;
+}
+
+/* Watermark: fixed elements repeat on every printed page */
+.ktdoc .watermark {
+  position: fixed;
+  top: 45%;
+  left: 50%;
+  width: 260mm;
+  margin-left: -130mm;
+  text-align: center;
+  white-space: nowrap;
+  transform: rotate(-35deg);
+  font-size: 60pt;
+  font-weight: 700;
+  color: rgba(13, 59, 102, 0.05);
+  letter-spacing: 0.1em;
+  pointer-events: none;
+  z-index: 0;
+  font-family: "IBM Plex Sans", "IBM Plex Sans Arabic", sans-serif;
+}
+
+/* Screen preview: show page boundaries, keep the watermark inside the document */
+.ktdoc.screen {
+  position: relative;
+  overflow: hidden;
+}
+.ktdoc.screen .page {
+  width: 210mm;
+  min-height: 297mm;
+  padding: 20mm;
+  margin: 0 auto 8mm;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(20, 24, 29, 0.18);
+  position: relative;
+  overflow: hidden;
+}
+.ktdoc.screen .page .watermark {
+  position: absolute;
+}
+.ktdoc.screen .page .section {
+  break-before: auto;
+}
+.ktdoc.screen .page .section + .section {
+  margin-top: 10mm;
+}
+.ktdoc.screen .doc-footer {
+  position: absolute;
+  bottom: 7mm;
+  left: 20mm;
+  right: 20mm;
+  font-size: 8.5pt;
+  color: var(--doc-ink-3);
+  border-top: 0.5pt solid var(--doc-rule);
+  padding-top: 1.5mm;
+  display: flex;
+  justify-content: space-between;
+}
+.ktdoc.print .page {
+  padding: 0;
+}
+.ktdoc.print .page + .page {
+  break-before: page;
+}
+.ktdoc.print .page .section:first-child {
+  break-before: auto;
+}
