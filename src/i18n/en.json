@@ -69,29 +69,29 @@
     "signatureRole": "Account Manager, Enterprise Sales",
     "noteTitle": "A note from your account manager",
     "new": {
-      "standard": "Thank you for the opportunity to support {customer}. This proposal sets out the services we recommend for your requirements, the service levels that apply, and the commercial terms for a {term} month agreement. Every price in this document is taken from the current Kalaam price book and every term from our approved clause library, so the document can be accepted as it stands. Your account team is available to walk through the proposal with you and to arrange a site survey at a time that suits you.",
-      "concise": "Thank you for considering Kalaam for {customer}. Please find our proposal for {serviceList} on a {term} month term. The commercial summary in section 8 shows the monthly and one-time charges, and section 11 contains the acceptance form. We would be glad to arrange a short call to answer any questions."
+      "standard": "Thank you for the opportunity to support {customer}. This proposal sets out the services we recommend for your requirements, the service levels that apply, and the commercial terms for a {term} month agreement. Every price in this document is taken from the current Kalaam Telecom price book and every term from our approved clause library, so the document can be accepted as it stands. Your account team is available to walk through the proposal with you and to arrange a site survey at a time that suits you.",
+      "concise": "Thank you for considering Kalaam Telecom for {customer}. Please find our proposal for {serviceList} on a {term} month term. The commercial summary in section 8 shows the monthly and one-time charges, and section 11 contains the acceptance form. We would be glad to arrange a short call to answer any questions."
     },
     "expansion": {
-      "standard": "Thank you for your continued trust in Kalaam since {since}. This proposal extends the services that {customer} already uses with {serviceList} across {siteCount} sites. It reuses your existing Kalaam circuits where they are suitable, and it sets out the service levels, delivery plan and commercial terms for a {term} month agreement. Your account team will coordinate delivery with your IT team site by site.",
-      "concise": "Thank you for working with Kalaam since {since}. Please find our proposal to extend your network with {serviceList} across {siteCount} sites on a {term} month term. The site schedule in section 6 and the implementation plan in section 9 show how each site will be delivered."
+      "standard": "Thank you for your continued trust in Kalaam Telecom since {since}. This proposal extends the services that {customer} already uses with {serviceList} across {siteCount} sites. It reuses your existing Kalaam Telecom circuits where they are suitable, and it sets out the service levels, delivery plan and commercial terms for a {term} month agreement. Your account team will coordinate delivery with your IT team site by site.",
+      "concise": "Thank you for working with Kalaam Telecom since {since}. Please find our proposal to extend your network with {serviceList} across {siteCount} sites on a {term} month term. The site schedule in section 6 and the implementation plan in section 9 show how each site will be delivered."
     },
     "renewal": {
-      "standard": "Thank you for choosing Kalaam since {since}. Your current agreement is approaching its end date, and this proposal renews your services for a further {term} months. It also includes the changes we discussed: {serviceList}. Renewed services continue without interruption, and new services are delivered on the plan in section 9.",
+      "standard": "Thank you for choosing Kalaam Telecom since {since}. Your current agreement is approaching its end date, and this proposal renews your services for a further {term} months. It also includes the changes we discussed: {serviceList}. Renewed services continue without interruption, and new services are delivered on the plan in section 9.",
       "concise": "Thank you for your continued partnership since {since}. This proposal renews your services for {term} months and adds {serviceList}. Existing services continue without interruption."
     }
   },
   "summary": {
     "new": {
-      "standard": "{customer} needs {needSummary}. Kalaam proposes {serviceList} at {siteCount} site(s), delivered over the Kalaam network with a {slaTier} service level and monitored 24 hours a day by the Kalaam network operations center. The proposal covers a {term} month term with fixed monthly charges, and all charges are shown before and after VAT.",
+      "standard": "{customer} needs {needSummary}. Kalaam Telecom proposes {serviceList} at {siteCount} site(s), delivered over the Kalaam Telecom network with a {slaTier} service level and monitored 24 hours a day by the Kalaam Telecom network operations center. The proposal covers a {term} month term with fixed monthly charges, and all charges are shown before and after VAT.",
       "outcomes": "This proposal gives {customer} {needSummary}. The solution combines {serviceList} at {siteCount} site(s) with a {slaTier} service level. Charges are fixed for the {term} month term and are shown before and after VAT in the commercial summary."
     },
     "expansion": {
-      "standard": "{customer} needs {needSummary}. Kalaam proposes {serviceList} across {siteCount} sites, managed centrally and monitored 24 hours a day by the Kalaam network operations center. Existing Kalaam circuits are reused where suitable. The proposal covers a {term} month term with a {slaTier} service level on the access circuits.",
+      "standard": "{customer} needs {needSummary}. Kalaam Telecom proposes {serviceList} across {siteCount} sites, managed centrally and monitored 24 hours a day by the Kalaam Telecom network operations center. Existing Kalaam Telecom circuits are reused where suitable. The proposal covers a {term} month term with a {slaTier} service level on the access circuits.",
       "outcomes": "This proposal gives {customer} {needSummary}. The solution brings {siteCount} sites onto {serviceList}, with central management and a {slaTier} service level on the access circuits, for a {term} month term."
     },
     "renewal": {
-      "standard": "{customer} needs {needSummary}. Kalaam proposes to renew the existing services and to add {serviceList} at {siteCount} site(s), with a {slaTier} service level. The proposal covers a {term} month term, and renewed services continue without interruption.",
+      "standard": "{customer} needs {needSummary}. Kalaam Telecom proposes to renew the existing services and to add {serviceList} at {siteCount} site(s), with a {slaTier} service level. The proposal covers a {term} month term, and renewed services continue without interruption.",
       "outcomes": "This proposal renews the services of {customer} for {term} months and delivers {needSummary}. It includes {serviceList} at {siteCount} site(s) with a {slaTier} service level."
     },
     "need": {
@@ -132,14 +132,14 @@
     "diagramSdwan": "SD-WAN topology",
     "diagramSip": "Voice path",
     "customerSite": "Customer site",
-    "kalaamNetwork": "Kalaam network",
+    "kalaamNetwork": "Kalaam Telecom network",
     "internet": "Internet",
     "fiber": "Fiber",
     "backup5g": "5G backup",
     "offNetLink": "Partner last mile",
     "pbx": "Customer PBX",
     "sipTrunk": "SIP Trunk",
-    "voiceNetwork": "Kalaam voice network",
+    "voiceNetwork": "Kalaam Telecom voice network",
     "pstn": "Public telephone network",
     "orchestrator": "Orchestrator"
   },
@@ -156,7 +156,7 @@
     "existingUnderlay": "Existing {bandwidth}"
   },
   "sla": {
-    "label": "Service level terms per Kalaam SLA annex, version shown in footer.",
+    "label": "Service level terms per Kalaam Telecom SLA annex, version shown in footer.",
     "colTier": "Service level",
     "colAvailability": "Monthly availability",
     "colRestore": "Restore target",
@@ -180,9 +180,9 @@
     "standardBand1": "Below 99.5% to 99.0%",
     "standardBand2": "Below 99.0%",
     "cap": "Maximum credit per month",
-    "byoNote": "Sites that use a customer-provided underlay have no availability service level on the SD-WAN overlay. Kalaam monitors these sites and raises faults with the customer.",
-    "sdwanNote": "The SD-WAN overlay follows the service level of the Kalaam access circuit at each site.",
-    "sipNote": "The SIP Trunk follows the service level of the Kalaam access circuit at the trunk site."
+    "byoNote": "Sites that use a customer-provided underlay have no availability service level on the SD-WAN overlay. Kalaam Telecom monitors these sites and raises faults with the customer.",
+    "sdwanNote": "The SD-WAN overlay follows the service level of the Kalaam Telecom access circuit at each site.",
+    "sipNote": "The SIP Trunk follows the service level of the Kalaam Telecom access circuit at the trunk site."
   },
   "commercial": {
     "recurringTitle": "Monthly recurring charges",
@@ -227,7 +227,7 @@
     "colDestination": "Destination",
     "colRate": "Rate per minute",
     "rate": {
-      "onnet": "Calls between Kalaam numbers",
+      "onnet": "Calls between Kalaam Telecom numbers",
       "nationalFixed": "National fixed",
       "nationalMobile": "National mobile",
       "gcc": "GCC countries",
@@ -253,7 +253,7 @@
     "legendOverlay": "Overlay and voice"
   },
   "terms": {
-    "intro": "The following standard terms from the Kalaam clause library apply to this proposal."
+    "intro": "The following standard terms from the Kalaam Telecom clause library apply to this proposal."
   },
   "acceptance": {
     "intro": "To accept this proposal, please sign below and return a copy to your account manager before the validity date.",

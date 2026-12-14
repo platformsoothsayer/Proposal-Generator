@@ -23,7 +23,7 @@ function Cover({ m }: { m: DocModel }) {
   const { t, s } = m;
   return (
     <section className="cover" data-section="cover">
-      <div className="wordmark">kalaam</div>
+      <div className="wordmark">Kalaam Telecom</div>
       <div className="band">
         <div className="kicker">{t("cover.kicker")}</div>
         <h1>{t("cover.titlePattern", { services: m.join(m.serviceTitles) })}</h1>

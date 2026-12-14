@@ -1,4 +1,4 @@
-# Kalaam Proposal Studio
+# Kalaam Telecom Proposal Studio
 
 A working demonstration of an automated proposal generator for Kalaam Telecom's standard products, prepared by Soothsayer Analytics. An account manager goes from a CRM opportunity to a branded, validated, approved and versioned PDF proposal in English and Arabic, typically in under two minutes.
 
@@ -10,7 +10,7 @@ Three principles are visible on every screen:
 
 Exceptions route to the right approver automatically, and every change is versioned and audited.
 
-> Customers, people, prices, SLAs and terms are illustrative. Kalaam's catalog, price book, rules and templates replace them in delivery. The app and every PDF carry "Demonstration" labels.
+> Customers, people, prices, SLAs and terms are illustrative. Kalaam Telecom's catalog, price book, rules and templates replace them in delivery. The app and every PDF carry "Demonstration" labels.
 
 ## What is in the demo
 
@@ -99,10 +99,10 @@ Optional environment variables:
 
 All state lives in the browser (localStorage). Open the user menu (initials in the top right) and select **Reset demo**. It restores the seeded state: 40 labelled sample proposals and no live proposals.
 
-## Swap in Kalaam brand assets
+## Swap in Kalaam Telecom brand assets
 
 1. Colors: edit `src/brand/tokens.css`. The app and the proposal document read every color from these variables.
-2. Logo: put the approved file in `public/brand/` (for example `logo.svg`) and set `NEXT_PUBLIC_BRAND_LOGO=/brand/logo.svg`. Until then a text wordmark in the primary color is used. No Kalaam artwork is copied into this demo.
+2. Logo: put the approved file in `public/brand/` (for example `logo.svg`) and set `NEXT_PUBLIC_BRAND_LOGO=/brand/logo.svg`. Until then a text wordmark in the primary color is used. No Kalaam Telecom artwork is copied into this demo.
 3. Fonts: replace the woff2 files in `src/pdf/fonts` and the names in `src/app/layout.tsx` and `src/pdf/render.ts`.
 4. Template version: bump `data/templates.json` so every new document records the new version in its footer.
 
@@ -136,7 +136,7 @@ Before the meeting: open the production URL in Chrome or Edge, select **Reset de
 
 - "Today proposals are built by hand in Word and Excel, which causes inconsistent formatting, errors and slow turnaround."
 - Three principles: **select, don't type. Rules price it. The template lays it out.**
-- Point at the footer line: everything is illustrative, and Kalaam's real catalog, rules and templates replace it in delivery.
+- Point at the footer line: everything is illustrative, and Kalaam Telecom's real catalog, rules and templates replace it in delivery.
 
 ## Scenario A: new customer, Managed DIA, the speed run (3 minutes)
 
@@ -186,5 +186,5 @@ Before the meeting: open the production URL in Chrome or Edge, select **Reset de
 
 - **Analytics:** one tile per success criterion (C1 to C5), each with its proposed definition. Sample data is labelled. The quote-to-close baseline is "To be measured with Kalaam".
 - **Readiness:** nine departments, each with an acceptance checklist. 100% acceptance means all nine sign off (C4).
-- **Scope:** every item in Kalaam's scope document, with a "Show me" link to the exact screen.
-- Say plainly: customers, prices and terms are illustrative. In delivery, Kalaam's catalog, price book, rules and templates replace them, and the CRM adapter connects to Kalaam's CRM.
+- **Scope:** every item in Kalaam Telecom's scope document, with a "Show me" link to the exact screen.
+- Say plainly: customers, prices and terms are illustrative. In delivery, Kalaam Telecom's catalog, price book, rules and templates replace them, and the CRM adapter connects to Kalaam Telecom's CRM.

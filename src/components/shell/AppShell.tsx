@@ -160,7 +160,7 @@ function SideNav() {
     ...(role === "sales-operations" ? [{ href: "/admin", label: "Admin", icon: Settings }] : []),
   ];
   return (
-    <nav aria-label="Main" className="no-print sticky top-14 hidden h-[calc(100vh-56px)] w-52 shrink-0 border-r border-line bg-surface px-2 py-3 md:block">
+    <nav aria-label="Main" className="no-print sticky top-14 hidden h-[calc(100vh-56px)] w-52 shrink-0 flex-col border-r border-line bg-surface px-2 py-3 md:flex">
       <ul className="flex flex-col gap-0.5">
         {items.map((it) => {
           const active = it.href === "/" ? pathname === "/" : pathname.startsWith(it.href);
@@ -184,6 +184,11 @@ function SideNav() {
           );
         })}
       </ul>
+      <div className="mt-auto border-t border-line px-2.5 pt-3" data-testid="soothsayer-brand">
+        <div className="mb-1.5 text-[12px] text-ink-3">From</div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/brand/soothsayer-analytics.webp" alt="Soothsayer Analytics" width={160} height={44} className="h-auto w-40" />
+      </div>
     </nav>
   );
 }

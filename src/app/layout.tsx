@@ -33,7 +33,7 @@ const plexMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Kalaam Proposal Studio",
+  title: "Kalaam Telecom Proposal Studio",
   description: "Standard products proposal generator. Demonstration build prepared by Soothsayer Analytics.",
   robots: { index: false, follow: false },
 };

@@ -194,7 +194,7 @@ function SiteCard({ site }: { site: Site }) {
           </div>
           {site.sdwan ? (
             <div className="grid gap-2 sm:grid-cols-2">
-              <Field label="Edge size" htmlFor={f("edge")} hint={`Underlay: ${underlay.source === "none" ? "none" : `${underlay.bandwidthMbps} Mbps (${underlay.source === "installed" ? "installed Kalaam DIA" : underlay.source === "proposal" ? "Kalaam DIA in this proposal" : "customer-provided"})`}`}>
+              <Field label="Edge size" htmlFor={f("edge")} hint={`Underlay: ${underlay.source === "none" ? "none" : `${underlay.bandwidthMbps} Mbps (${underlay.source === "installed" ? "installed Kalaam Telecom DIA" : underlay.source === "proposal" ? "Kalaam Telecom DIA in this proposal" : "customer-provided"})`}`}>
                 <Select id={f("edge")} value={site.sdwan.edge} disabled={!editable} data-testid={`sdwan-edge-${site.id}`} onChange={(e) => setSite({ ...site, sdwan: { ...site.sdwan!, edge: e.target.value as EdgeSize } }, { field: "Edge size", from: site.sdwan!.edge, to: e.target.value })}>
                   <option value="S">Small · up to 100 Mbps · BHD 85.000 list</option>
                   <option value="M">Medium · up to 500 Mbps · BHD 150.000 list</option>

@@ -72,7 +72,7 @@ const GUIDES: { role: string; steps: string[]; illustration: React.ReactNode }[]
     role: "Marketing and Brand",
     steps: [
       "Review the master template KT-TPL-STD 3.2 under Admin, Templates, in English and Arabic.",
-      "Brand tokens live in one file. Kalaam's palette, fonts and logo replace them without code changes.",
+      "Brand tokens live in one file. Kalaam Telecom's palette, fonts and logo replace them without code changes.",
       "Every PDF prints the template version and fingerprint in the footer, so any document can be traced.",
     ],
     illustration: (
@@ -194,7 +194,7 @@ export default function HelpPage() {
       </Card>
       <section className="print-card rounded-[6px] border-2 border-primary bg-surface p-5" aria-label="Quick reference card" data-testid="quick-reference">
         <div className="mb-3 flex items-center justify-between border-b border-line pb-2">
-          <h2 className="text-[18px] font-semibold text-primary">Kalaam Proposal Studio · Quick reference</h2>
+          <h2 className="text-[18px] font-semibold text-primary">Kalaam Telecom Proposal Studio · Quick reference</h2>
           <span className="text-[12px] text-ink-3">Demonstration build. Illustrative prices.</span>
         </div>
         <div className="grid gap-4 text-[13px] sm:grid-cols-3">

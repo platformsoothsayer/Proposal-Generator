@@ -86,10 +86,10 @@
   flex-direction: column;
 }
 .ktdoc .cover .wordmark {
-  font-size: 30pt;
+  font-size: 26pt;
   font-weight: 700;
   color: var(--doc-primary);
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
   font-family: "IBM Plex Sans", sans-serif;
 }
 .ktdoc .cover .band {

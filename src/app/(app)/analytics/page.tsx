@@ -127,7 +127,7 @@ export default function AnalyticsPage() {
     <div className="space-y-4">
       <PageHeader
         title="Analytics"
-        description="One tile per success criterion from Kalaam's scope. Definitions are our proposal, to be confirmed with Kalaam. Live session proposals are always included and shown in teal."
+        description="One tile per success criterion from Kalaam Telecom's scope. Definitions are our proposal, to be confirmed with Kalaam Telecom. Live session proposals are always included and shown in teal."
         actions={
           <label className="flex items-center gap-2 text-[14px]">
             Include sample data

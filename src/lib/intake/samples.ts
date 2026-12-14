@@ -3,7 +3,7 @@ export const SAMPLE_EMAILS = [
   {
     id: "A",
     label: "Tylos Crest Capital (English, new internet line)",
-    text: "Dear Kalaam team, we are moving our head office to Bahrain Financial Harbour, Block 346, in February. We need a dedicated internet line of around 100 Mbps with the best uptime you offer, protection against DDoS attacks and a backup connection in case the fiber goes down. We would like a 3 year contract. Please send us a proposal. Regards, Head of IT, Tylos Crest Capital",
+    text: "Dear Kalaam Telecom team, we are moving our head office to Bahrain Financial Harbour, Block 346, in February. We need a dedicated internet line of around 100 Mbps with the best uptime you offer, protection against DDoS attacks and a backup connection in case the fiber goes down. We would like a 3 year contract. Please send us a proposal. Regards, Head of IT, Tylos Crest Capital",
   },
   {
     id: "B",

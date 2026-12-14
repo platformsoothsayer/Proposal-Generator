@@ -125,7 +125,7 @@ export function StepCustomer() {
         <CardHeader>
           <div>
             <CardTitle>Installed base</CardTitle>
-            <CardDescription>Existing Kalaam services for this account, from the CRM asset records.</CardDescription>
+            <CardDescription>Existing Kalaam Telecom services for this account, from the CRM asset records.</CardDescription>
           </div>
         </CardHeader>
         {installed.length === 0 ? (

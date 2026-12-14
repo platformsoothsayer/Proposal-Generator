@@ -1,6 +1,6 @@
 # Decisions
 
-Judgment calls made while building Kalaam Proposal Studio, with the reason for each. Where the brief was ambiguous, the choice keeps the demo truthful, deterministic and consistent with the rest of the brief.
+Judgment calls made while building Kalaam Telecom Proposal Studio, with the reason for each. Where the brief was ambiguous, the choice keeps the demo truthful, deterministic and consistent with the rest of the brief.
 
 ## Platform and framework
 
@@ -30,12 +30,12 @@ Judgment calls made while building Kalaam Proposal Studio, with the reason for e
 | 17 | The fingerprint is a pure-JS SHA-256 over canonical JSON (sorted keys) of the snapshot. Internal cost and margin are **not** in the snapshot. | Same result in the browser, on the server and in tests, and margin can never reach a PDF. |
 | 18 | The footer on every page comes from Chromium's `footerTemplate` (reference, version, page X of Y, template, clause library, Confidential, demonstration line). The fingerprint and price book appear in a **document control block at the end of the last page**. | Chromium footer templates cannot tell which page is the last one. The block sits at the bottom of the acceptance page, the last page. |
 | 19 | Identical lines at several sites are grouped in the commercial tables (for example 5 x 702.000 = 3,510.000 with the five clinics listed). The site schedule lists every site. | Matches the golden presentation in section 9 and keeps multi-site tables readable. |
-| 20 | SIP R10 "existing numbers" means Kalaam numbers already on the account (`existingKalaamNumbers`). Numbers at another operator are the ones to port. | Ported numbers need Kalaam DID capacity to land on. |
+| 20 | SIP R10 "existing numbers" means Kalaam Telecom numbers already on the account (`existingKalaamNumbers`). Numbers at another operator are the ones to port. | Ported numbers need Kalaam Telecom DID capacity to land on. |
 | 21 | The installed DIA at Qalali HQ counts as the SD-WAN underlay and toward the bundle. It stays in place (no line in the proposal), because its contract runs 14 more months. | Section 9, Scenario B. |
 | 22 | The SD-WAN hub edge size is defaulted to Large (rule R04). Branch edges are sized from the underlay bandwidth. | R04 and R05. |
 | 23 | R04 findings are shown once, at the top of Step 3, not under a site. | It is a network-level rule. |
 | 24 | R15 (Premium SLA off-net) and D5 (approvals) are **blocks cleared by approval**. They do not prevent submission, but they prevent generation until the approval is granted. | Section 7 R15 "resolved by approval". |
-| 25 | Off-net last mile applies whenever a Kalaam DIA is at an off-net site. The setup NRC applies to new circuits only. Installation (KT-DIA-INS) also applies to new off-net circuits. | Scenario B golden totals waive 5 installations, including Budaiya. |
+| 25 | Off-net last mile applies whenever a Kalaam Telecom DIA is at an off-net site. The setup NRC applies to new circuits only. Installation (KT-DIA-INS) also applies to new off-net circuits. | Scenario B golden totals waive 5 installations, including Budaiya. |
 | 26 | Margin: monthly cost per line is list price before term multiplier x cost ratio x quantity, rounded to the fil. Premium SLA cost is 15% x list bandwidth x 0.20. Margin below 35% is compared exactly in integers. | Section 6.6. Scenario B at 8% gives 42.3%. |
 | 27 | "Catalog" uses US spelling in the UI. The brief writes "catalogue", but section 21.3 requires US spelling. | Style rule. |
 

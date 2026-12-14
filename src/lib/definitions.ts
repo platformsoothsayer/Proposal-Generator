@@ -1,4 +1,4 @@
-/** Section 4 of the brief: proposed definitions, to be confirmed with Kalaam. Shown on /scope and /analytics. */
+/** Section 4 of the brief: proposed definitions, to be confirmed with Kalaam Telecom. Shown on /scope and /analytics. */
 export const DEFINITIONS = {
   flow: {
     title: "Industry-standard flow: configure, price, quote",
@@ -60,7 +60,7 @@ export const DEFINITIONS = {
     points: [
       "Quote-to-close days = date the customer accepted minus the date the first version was sent.",
       "Also tracked: proposal turnaround (opportunity at Proposal stage to first version sent) and approval turnaround.",
-      "The baseline is measured from Kalaam's CRM before go-live. Until then it shows as To be measured with Kalaam.",
+      "The baseline is measured from Kalaam Telecom's CRM before go-live. Until then it shows as To be measured with Kalaam Telecom.",
     ],
   },
   standard: {

@@ -33,7 +33,7 @@ const GROUP: Record<string, string> = { P: "Problem", S: "Scope area", O: "Expec
 export default function ScopePage() {
   return (
     <div className="space-y-4">
-      <PageHeader title="Scope traceability" description="Every item in Kalaam's scope document, how the demo satisfies it, and a link to the exact screen and state. Nothing is dropped." />
+      <PageHeader title="Scope traceability" description="Every item in Kalaam Telecom's scope document, how the demo satisfies it, and a link to the exact screen and state. Nothing is dropped." />
       <Card>
         <table className="w-full text-[14px]" data-testid="scope-table">
           <thead>
@@ -71,7 +71,7 @@ export default function ScopePage() {
         <CardHeader>
           <div>
             <CardTitle>Definitions for what the scope leaves open</CardTitle>
-            <CardDescription>Our proposal to Kalaam, to be confirmed.</CardDescription>
+            <CardDescription>Our proposal to Kalaam Telecom, to be confirmed.</CardDescription>
           </div>
         </CardHeader>
         <CardBody className="grid gap-5 lg:grid-cols-2">
